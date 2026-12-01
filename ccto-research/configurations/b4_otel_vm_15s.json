@@ -1,0 +1,71 @@
+{
+  "experiment_id": "EXP-20261128T000000Z-CCTO01",
+  "baseline_id": "B4",
+  "target": "198.51.100.9:9100",
+  "vm": {
+    "base_url": "http://localhost:8428",
+    "grafana_url": "http://localhost:3000",
+    "timeout_s": 15,
+    "data_path": null
+  },
+  "configured_interval_s": 15,
+  "warmup_s": 120,
+  "cooldown_s": 60,
+  "seed": 20261128,
+  "collector_config": "../collector_configs/b4_otel_vm_15s.yaml",
+  "workload": {
+    "type": "cpu_spike",
+    "execution": "local",
+    "duration_s": 180,
+    "intensity": 0.6,
+    "threads": 2,
+    "memory_mb": 128,
+    "file_size_mb": 128,
+    "url": "http://127.0.0.1:9100/metrics",
+    "rate": 2.0,
+    "workdir": "tmp",
+    "seed": 20261128,
+    "keep_file": false,
+    "allow_external_url": false,
+    "command": ""
+  },
+  "raw_metrics": [
+    "up{instance=\"{instance}\"}",
+    "node_cpu_seconds_total{instance=\"{instance}\"}",
+    "node_memory_MemAvailable_bytes{instance=\"{instance}\"}",
+    "node_memory_MemTotal_bytes{instance=\"{instance}\"}"
+  ],
+  "query_latency": {
+    "interval_s": 10,
+    "window_s": 60,
+    "step_s": 15,
+    "queries": [
+      "up{instance=\"{instance}\"}",
+      "rate(node_cpu_seconds_total{instance=\"{instance}\"}[5m])",
+      "node_memory_MemAvailable_bytes{instance=\"{instance}\"}",
+      "node_memory_MemTotal_bytes{instance=\"{instance}\"}"
+    ]
+  },
+  "overhead": {
+    "sample_interval_s": 5,
+    "process_names": [
+      "otelcol-contrib",
+      "victoria-metrics-prod",
+      "grafana",
+      "node_exporter"
+    ]
+  },
+  "quality": {
+    "reference_run": null,
+    "reference_metric": "cpu_utilization",
+    "event_metric": "cpu_utilization",
+    "event_operator": ">=",
+    "event_threshold": 80.0,
+    "event_types": [
+      "cpu_spike"
+    ],
+    "min_event_duration_s": 5.0,
+    "event_match_window_s": 30.0,
+    "tolerance_ms": 15000
+  }
+}

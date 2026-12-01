@@ -1,0 +1,153 @@
+{
+  "config_sha256": "04c74155fb7fe6ddb217b3066ad56c8891a81393df14217237c5c377d71bd55f",
+  "experiment_id": "EXP-20261128T090000Z-LOCAL01",
+  "generated_at_utc": "2026-11-28T10:35:29.062Z",
+  "grafana": {
+    "body": "{\n  \"database\": \"ok\",\n  \"version\": \"12.2.0\",\n  \"commit\": \"92f1fba9b4b6700328e99e97328d6639df8ddc3d\"\n}",
+    "status_code": 200,
+    "url": "http://localhost:3000/api/health",
+    "verification_status": "VERIFIED"
+  },
+  "host": {
+    "cpu": {
+      "command": "lscpu",
+      "returncode": 0,
+      "status": "VERIFIED",
+      "stderr": "",
+      "stdout": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  16\nOn-line CPU(s) list:                     0-15\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz\nCPU family:                              6\nModel:                                   165\nThread(s) per core:                      2\nCore(s) per socket:                      8\nSocket(s):                               1\nStepping:                                5\nCPU max MHz:                             4800.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                5799.77\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi pku ospke md_clear flush_l1d arch_capabilities ibpb_exit_to_user\nVirtualization:                          VT-x\nL1d cache:                               256 KiB (8 instances)\nL1i cache:                               256 KiB (8 instances)\nL2 cache:                                2 MiB (8 instances)\nL3 cache:                                16 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-15\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Indirect target selection: Mitigation; Aligned branch/return thunks\nVulnerability Itlb multihit:             KVM: Mitigation: VMX disabled\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; Enhanced IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop\nVulnerability Srbds:                     Mitigation; Microcode\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace"
+    },
+    "disk": {
+      "command": "df -h",
+      "returncode": 0,
+      "status": "VERIFIED",
+      "stderr": "",
+      "stdout": "Filesystem      Size  Used Avail Use% Mounted on\ntmpfs           1.6G  4.9M  1.6G   1% /run\n/dev/nvme0n1p5   46G   38G  6.2G  86% /\ntmpfs           7.7G   81M  7.7G   2% /dev/shm\ntmpfs           5.0M  4.0K  5.0M   1% /run/lock\nefivarfs        320K   71K  245K  23% /sys/firmware/efi/efivars\n/dev/sda6       252G   84G  156G  36% /mnt/Moodledata\n/dev/nvme0n1p6   46G  210M   43G   1% /boot\n/dev/sda4       137G  119G   11G  92% /home\n/dev/nvme0n1p1   96M   36M   61M  38% /boot/efi\ntmpfs           1.6G  184K  1.6G   1% /run/user/1000"
+    },
+    "docker_compose_version": {
+      "command": "docker compose version",
+      "returncode": 0,
+      "status": "VERIFIED",
+      "stderr": "",
+      "stdout": "Docker Compose version v5.7.2"
+    },
+    "docker_version": {
+      "command": "docker version",
+      "returncode": 1,
+      "status": "NOT VERIFIED",
+      "stderr": "permission denied while trying to connect to the docker API at unix:///var/run/docker.sock",
+      "stdout": "Client:\n Version:           29.10.0\n API version:       1.57\n Go version:        go1.27.4\n Git commit:        fdd4b8e\n Built:             Tue Nov 17 16:49:50 2026\n OS/Arch:           linux/amd64\n Context:           default"
+    },
+    "kernel": {
+      "command": "uname -sr",
+      "returncode": 0,
+      "status": "VERIFIED",
+      "stderr": "",
+      "stdout": "Linux 6.8.0-149-generic"
+    },
+    "memory": {
+      "command": "free -h",
+      "returncode": 0,
+      "status": "VERIFIED",
+      "stderr": "",
+      "stdout": "total        used        free      shared  buff/cache   available\nMem:            15Gi        10Gi       469Mi       714Mi       4.3Gi       4.7Gi\nSwap:           46Gi       1.9Gi        44Gi"
+    },
+    "os_release": {
+      "command": "lsb_release -a",
+      "returncode": 0,
+      "status": "VERIFIED",
+      "stderr": "No LSB modules are available.",
+      "stdout": "Distributor ID:\tUbuntu\nDescription:\tUbuntu 22.04.5 LTS\nRelease:\t22.04\nCodename:\tjammy"
+    }
+  },
+  "processes": {
+    "matched": [
+      {
+        "cmdline": "grafana server --homepath=/usr/share/grafana --config=/etc/grafana/grafana.ini --packaging=docker cfg:default.log.mode=console cfg:default.paths.data=/var/lib/grafana cfg:default.paths.logs=/var/log/grafana cfg:default.paths.plugins=/var/lib/grafana/plugins cfg:default.paths.provisioning=/etc/grafana/provisioning",
+        "comm": "grafana",
+        "component": "grafana",
+        "pid": 5498
+      },
+      {
+        "cmdline": "/victoria-metrics-prod",
+        "comm": "victoria-metric",
+        "component": "victoria-metrics-prod",
+        "pid": 5500
+      },
+      {
+        "cmdline": "/bin/node_exporter --path.rootfs=/host",
+        "comm": "node_exporter",
+        "component": "node_exporter",
+        "pid": 5501
+      },
+      {
+        "cmdline": "/otelcol-contrib --config /etc/otel/config.yaml",
+        "comm": "otelcol-contrib",
+        "component": "otelcol-contrib",
+        "pid": 49898
+      }
+    ],
+    "names": [
+      "otelcol-contrib",
+      "victoria-metrics-prod",
+      "grafana",
+      "node_exporter"
+    ],
+    "verification_status": "VERIFIED"
+  },
+  "target": "node_exporter:9100",
+  "vm": {
+    "export": {
+      "response_bytes": 205,
+      "status": 200,
+      "url": "http://localhost:8428/api/v1/export?match%5B%5D=up%7Binstance%3D%22node_exporter%3A9100%22%7D&start=1795862009&end=1795862129"
+    },
+    "health": {
+      "body": "OK",
+      "duration_ms": 4.25,
+      "status": 200,
+      "url": "http://localhost:8428/health"
+    },
+    "status": "VERIFIED",
+    "up_query": {
+      "duration_ms": 0.831,
+      "payload": {
+        "data": {
+          "result": [
+            {
+              "metric": {
+                "__name__": "up",
+                "instance": "node_exporter:9100",
+                "job": "node_exporter"
+              },
+              "value": [
+                1795862129,
+                "1"
+              ]
+            }
+          ],
+          "resultType": "vector"
+        },
+        "stats": {
+          "executionTimeMsec": 0,
+          "seriesFetched": "1"
+        },
+        "status": "success"
+      },
+      "response_bytes": 223,
+      "status": 200,
+      "url": "http://localhost:8428/api/v1/query?query=up%7Binstance%3D%22node_exporter%3A9100%22%7D"
+    },
+    "up_values": [
+      "1"
+    ],
+    "versions": {
+      "duration_ms": 2.144,
+      "response_bytes": 79343,
+      "status": 200,
+      "url": "http://localhost:8428/metrics",
+      "versions": {
+        "vm_app_version": "vm_app_version{version=\"victoria-metrics-20250912-132726-tags-v1.126.0-0-gaa429631a6\", short_version=\"v1.126.0\"} 1"
+      }
+    }
+  }
+}

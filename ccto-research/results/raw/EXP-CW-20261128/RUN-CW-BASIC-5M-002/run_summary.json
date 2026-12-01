@@ -1,0 +1,65 @@
+{
+  "aws_profile": "research",
+  "cpu10_metric_count": 0,
+  "detailed_monitoring": "disabled",
+  "end_utc": "2026-11-28T07:48:02Z",
+  "exclusion_reason": "read-only CloudWatch observation; no controlled workload or paired ground truth",
+  "experiment_id": "EXP-CW-20261128",
+  "identity": {
+    "account_last4": "3632",
+    "identity_sha256": "3b9265a9c52eeff4566dec115f67af0b4469190aed23dd739b0ae2bf6ba556b7",
+    "principal_kind": "assumed-role",
+    "status": "VERIFIED"
+  },
+  "inclusion_status": "EXCLUDED",
+  "instance_id": "i-0123456789abcdef0",
+  "instance_state": "running",
+  "latency": {
+    "metric_data": {
+      "count": 10,
+      "max_ms": 1754.106914,
+      "min_ms": 1365.805677,
+      "p50_ms": 1417.813379,
+      "p95_ms": 1619.717087,
+      "p99_ms": 1727.228949
+    },
+    "statistics": {
+      "count": 10,
+      "max_ms": 1448.091445,
+      "min_ms": 1370.268491,
+      "p50_ms": 1397.703158,
+      "p95_ms": 1441.750818,
+      "p99_ms": 1446.82332
+    }
+  },
+  "measurement_method": "AWS CLI wall-clock latency; GetMetricStatistics and GetMetricData",
+  "measurement_status": "VERIFIED_OBSERVATION",
+  "metric_name": "CPUUtilization",
+  "namespace": "AWS/EC2",
+  "observation": {
+    "first_timestamp_utc": "2026-11-28T05:48:00Z",
+    "interval_count": 23,
+    "last_timestamp_utc": "2026-11-28T07:43:00Z",
+    "max_interval_s": 300.0,
+    "median_interval_s": 300.0,
+    "min_interval_s": 300.0,
+    "sample_count": 24,
+    "unique_intervals_s": [
+      300.0
+    ]
+  },
+  "period_s": 300,
+  "pricing": {
+    "error": "aws: [ERROR]: An error occurred (AccessDeniedException) when calling the GetProducts operation: User: [redacted-arn] is not authorized to perform: pricing:GetProducts because no identity-based policy allows the pricing:GetProducts action",
+    "product_count": 0,
+    "response_bytes": 0,
+    "status": "ACCESS_DENIED"
+  },
+  "region": "us-east-1",
+  "requested_period_s": 300,
+  "run_dir": "/home/sarin/Music/monitoring-setup/ccto-research/results/raw/EXP-CW-20261128/RUN-CW-BASIC-5M-002",
+  "run_id": "RUN-CW-BASIC-5M-002",
+  "start_utc": "2026-11-28T05:48:02Z",
+  "statistic": "Average",
+  "target": "198.51.100.9:9100"
+}

@@ -22,20 +22,14 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana:latest
+    image: grafana/grafana:latest   # ✅ CORRECT INDENTATION
     container_name: grafana
+    env_file:
+      - .env
     environment:
-      - GF_SECURITY_ADMIN_PASSWORD=${GF_SECURITY_ADMIN_PASSWORD:-CHANGE_ME}
-      - GF_SECURITY_ADMIN_USER=${GF_SECURITY_ADMIN_USER:-admin}
-      - GF_SERVER_DOMAIN=${GF_SERVER_DOMAIN:-localhost}
-      - GF_SERVER_ROOT_URL=${GF_SERVER_ROOT_URL:-http://localhost:3000}
-      - GF_SMTP_ENABLED=${GF_SMTP_ENABLED:-false}
-      - GF_SMTP_HOST=${GF_SMTP_HOST:-smtp.example.invalid}
-      - GF_SMTP_USER=${GF_SMTP_USER:-change-me}
-      - GF_SMTP_PASSWORD=${GF_SMTP_PASSWORD:-CHANGE_ME}
-      - GF_SMTP_FROM_ADDRESS=${GF_SMTP_FROM_ADDRESS:-grafana@example.invalid}
-      - GF_SMTP_FROM_NAME=${GF_SMTP_FROM_NAME:-Grafana}
-      - GF_SMTP_STARTTLS_POLICY=${GF_SMTP_STARTTLS_POLICY:-Disabled}
+      - GF_SECURITY_ADMIN_PASSWORD=CHANGE_ME
+      - GF_SERVER_DOMAIN=grafana.example.invalid
+      - GF_SERVER_ROOT_URL=https://grafana.example.invalid
     ports:
       - "3000:3000"
     volumes:
@@ -52,8 +46,10 @@ services:
     restart: unless-stopped
     command:
       - "--path.rootfs=/host"
+      - "--collector.textfile.directory=/var/lib/node_exporter/textfile"
     volumes:
       - /:/host:ro
+      - ./ccto-research/results/textfile:/var/lib/node_exporter/textfile:ro
     expose:
       - "9100"
 

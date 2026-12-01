@@ -1,0 +1,48 @@
+{
+  "cpu10_discovery": {
+    "metric_count": 0
+  },
+  "identity": {
+    "account_last4": "3632",
+    "identity_sha256": "3b9265a9c52eeff4566dec115f67af0b4469190aed23dd739b0ae2bf6ba556b7",
+    "principal_kind": "assumed-role",
+    "status": "VERIFIED"
+  },
+  "instance": {
+    "instances": [
+      {
+        "InstanceId": "i-0123456789abcdef0",
+        "LaunchTime": "2026-09-01T15:19:12+00:00",
+        "Monitoring": "disabled",
+        "State": "running"
+      }
+    ],
+    "status": "VERIFIED"
+  },
+  "measurement_note": "All identifiers are redacted; account ID and full ARN are not persisted.",
+  "metric_discovery": {
+    "metric_count": 1,
+    "metric_name": "CPUUtilization",
+    "metrics": [
+      {
+        "Dimensions": [
+          {
+            "Name": "InstanceId",
+            "Value": "i-0123456789abcdef0"
+          }
+        ],
+        "MetricName": "CPUUtilization",
+        "Namespace": "AWS/EC2"
+      }
+    ],
+    "namespace": "AWS/EC2",
+    "status": "VERIFIED"
+  },
+  "pricing": {
+    "error": "aws: [ERROR]: An error occurred (AccessDeniedException) when calling the GetProducts operation: User: [redacted-arn] is not authorized to perform: pricing:GetProducts because no identity-based policy allows the pricing:GetProducts action",
+    "product_count": 0,
+    "response_bytes": 0,
+    "status": "ACCESS_DENIED"
+  },
+  "status": "VERIFIED"
+}

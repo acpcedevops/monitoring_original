@@ -1,0 +1,34 @@
+{
+  "grid_version": "ccto-sensitivity-grid-v1",
+  "status": "STAGED_NOT_VERIFIED",
+  "base_config": "configurations/ccto_default.json",
+  "result_validity": "NO RESULT IS VALID UNTIL REPLAY AND EXPERIMENTS ARE RUN",
+  "parameters": {
+    "cost_budget_samples_per_hour": [180, 360, 720, 1440],
+    "hysteresis_margin": [0.0, 0.05, 0.1, 0.2],
+    "dwell_s": [0, 60, 300, 900],
+    "volatility_window_s": [15, 30, 60, 120],
+    "quality_min_proxy": [0.5, 0.6, 0.7, 0.8],
+    "quality_min_event_recall": [0.8, 0.85, 0.9, 0.95],
+    "quality_min_mae": [null, 0.5, 1.0, 2.0]
+  },
+  "fixed_during_sweep": {
+    "min_interval_s": 5,
+    "max_interval_s": 30,
+    "interval_step_s": 5,
+    "rollback_window_s": 600,
+    "rollback_proxy_drop": 0.1,
+    "volatility_scale": 20.0,
+    "volatility_weight": 0.4,
+    "spike_weight": 0.4,
+    "missing_weight": 0.2,
+    "quality_tau_s": 45.0,
+    "quality_risk_sensitivity": 2.0
+  },
+  "notes": [
+    "One parameter is varied at a time from the base configuration.",
+    "quality_min_proxy is a controller constraint on an unvalidated proxy, not an event-recall or MAE measurement.",
+    "quality_min_event_recall and quality_min_mae are post-run evaluation thresholds and are not used as experimental outcomes before measurement.",
+    "Every sweep cell must be replayed before any experiment is considered."
+  ]
+}

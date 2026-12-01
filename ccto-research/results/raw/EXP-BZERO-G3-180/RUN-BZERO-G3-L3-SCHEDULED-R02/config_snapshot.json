@@ -1,0 +1,75 @@
+{
+  "_config_path": "/home/sarin/Music/monitoring-setup/ccto-research/configurations/bzero_g3_l3_scheduled_180.json",
+  "baseline_id": "L3",
+  "collector_config": "../collector_configs/local/l3_otel_vm_10s.yaml",
+  "configured_interval_s": 10,
+  "cooldown_s": 60,
+  "experiment_id": "EXP-BZERO-G3-180",
+  "overhead": {
+    "process_names": [
+      "otelcol-contrib",
+      "victoria-metrics-prod",
+      "grafana",
+      "node_exporter"
+    ],
+    "sample_interval_s": 5
+  },
+  "quality": {
+    "event_metric": "ccto_workload_event_active",
+    "event_operator": ">=",
+    "event_threshold": 0.5,
+    "event_types": [
+      "cpu_spike",
+      "scheduled"
+    ],
+    "match_window_s": 30.0,
+    "min_event_duration_s": 1.0
+  },
+  "query_latency": {
+    "interval_s": 10,
+    "queries": [
+      "up{instance=\"{instance}\"}",
+      "rate(node_cpu_seconds_total{instance=\"{instance}\"}[5m])",
+      "node_memory_MemAvailable_bytes{instance=\"{instance}\"}",
+      "node_memory_MemTotal_bytes{instance=\"{instance}\"}"
+    ],
+    "step_s": 15,
+    "window_s": 60
+  },
+  "raw_metrics": [
+    "up{instance=\"{instance}\"}",
+    "node_cpu_seconds_total{instance=\"{instance}\"}",
+    "node_memory_MemAvailable_bytes{instance=\"{instance}\"}",
+    "node_memory_MemTotal_bytes{instance=\"{instance}\"}",
+    "ccto_workload_event_active{instance=\"{instance}\"}"
+  ],
+  "repeat_index": 2,
+  "run_id": "RUN-BZERO-G3-L3-SCHEDULED-R02",
+  "run_order": 20,
+  "seed": 20261128,
+  "target": "node_exporter:9100",
+  "vm": {
+    "base_url": "http://localhost:8428",
+    "data_path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+    "grafana_url": "http://localhost:3000",
+    "timeout_s": 15
+  },
+  "vm_data_path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "warmup_s": 120,
+  "workload": {
+    "allow_external_url": false,
+    "command": "",
+    "duration_s": 180,
+    "execution": "local",
+    "file_size_mb": 128,
+    "intensity": 0.8,
+    "keep_file": false,
+    "memory_mb": 128,
+    "rate": 2.0,
+    "seed": 20261128,
+    "threads": 4,
+    "type": "scheduled",
+    "url": "http://127.0.0.1:9100/metrics",
+    "workdir": "tmp"
+  }
+}
