@@ -1,0 +1,32 @@
+{
+  "policy_version": "wato-v1",
+  "enabled": true,
+  "candidate_intervals_s": [5, 10, 15, 30],
+  "min_interval_s": 5,
+  "max_interval_s": 30,
+  "cost_budget_samples_per_hour": 720,
+  "quality_min_proxy": 0.4,
+  "max_missing_sample_rate": 0.25,
+  "max_query_latency_p95_ms": 1500,
+  "max_overhead_cpu_percent": 25,
+  "hysteresis_margin": 0.05,
+  "cooldown_s": 30,
+  "min_observations": 2,
+  "rollback_window_s": 120,
+  "rollback_proxy_drop": 0.15,
+  "event_active_max_interval_s": 10,
+  "volatility_scale": 20,
+  "quality_tau_s": 45,
+  "quality_risk_sensitivity": 2,
+  "weights": {
+    "missing": 0.15,
+    "volatility": 0.15,
+    "spike": 0.2,
+    "event": 0.3,
+    "latency": 0.1,
+    "overhead": 0.1
+  },
+  "disable_hysteresis": false,
+  "disable_cooldown": false,
+  "disable_rollback": false
+}

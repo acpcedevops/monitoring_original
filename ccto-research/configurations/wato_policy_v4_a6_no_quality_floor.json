@@ -1,0 +1,39 @@
+{
+  "ablation_id": "A6_NO_QUALITY_FLOOR",
+  "candidate_intervals_s": [
+    5,
+    10,
+    15,
+    30
+  ],
+  "cooldown_s": 30,
+  "cost_budget_samples_per_hour": 720,
+  "disable_cooldown": false,
+  "disable_hysteresis": false,
+  "disable_quality_floor": true,
+  "disable_rollback": false,
+  "enabled": true,
+  "event_active_max_interval_s": 10,
+  "hysteresis_margin": 0.05,
+  "max_interval_s": 30,
+  "max_missing_sample_rate": 0.25,
+  "max_overhead_cpu_percent": 25,
+  "max_query_latency_p95_ms": 1500,
+  "min_interval_s": 5,
+  "min_observations": 2,
+  "policy_version": "wato-v2",
+  "quality_min_proxy": 0.4,
+  "quality_risk_sensitivity": 2,
+  "quality_tau_s": 45,
+  "rollback_proxy_drop": 0.15,
+  "rollback_window_s": 120,
+  "volatility_scale": 20,
+  "weights": {
+    "event": 0.3,
+    "latency": 0.1,
+    "missing": 0.15,
+    "overhead": 0.1,
+    "spike": 0.2,
+    "volatility": 0.15
+  }
+}

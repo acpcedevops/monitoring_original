@@ -1,0 +1,82 @@
+{
+  "configs": [
+    {
+      "baseline_id": "WATO-FIXED-5S",
+      "config_id": "FIXED-5S",
+      "interval_s": 5,
+      "mode": "fixed"
+    },
+    {
+      "baseline_id": "WATO-FIXED-10S",
+      "config_id": "FIXED-10S",
+      "interval_s": 10,
+      "mode": "fixed"
+    },
+    {
+      "baseline_id": "WATO-FIXED-15S",
+      "config_id": "FIXED-15S",
+      "interval_s": 15,
+      "mode": "fixed"
+    },
+    {
+      "baseline_id": "WATO-FIXED-30S",
+      "config_id": "FIXED-30S",
+      "interval_s": 30,
+      "mode": "fixed"
+    },
+    {
+      "baseline_id": "WATO-ADAPTIVE",
+      "config_id": "ADAPTIVE",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_a5_complete.json"
+    }
+  ],
+  "controller_event_threshold_percent": 85.0,
+  "cooldown_s": 15,
+  "decision_interval_s": 15,
+  "decision_window_s": 60,
+  "detector_threshold_percent": 80.0,
+  "duration_s": 200,
+  "event_model": "wato-v4-events-v1",
+  "experiment_id": "EXP-WATO-MAIN-V4",
+  "min_decision_window_s": 30,
+  "notes": "WATO V4 confirmatory main matrix: 5 configurations x 3 workloads x 15 repetitions = 225 runs. Block-contemporaneous randomized ordering removes the temporal confound present in V3. Every workload runs the identical windowed event schedule (3 positive + 3 negative windows) so Recall, Precision, FPR, FNR and Detection Delay are identifiable in every condition.",
+  "ordering": "block_contemporaneous",
+  "post_apply_settle_s": 10,
+  "remote_target": "REMOTE_TARGET_HOST:9100",
+  "repeats": 15,
+  "seed": 20261210,
+  "target": "node_exporter:9100",
+  "vm_data_path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "warmup_s": 15,
+  "workloads": [
+    {
+      "baseline_estimated_cpu_percent": 7.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_low.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.3,
+      "label": "Low",
+      "threads": 4,
+      "workload_type": "low"
+    },
+    {
+      "baseline_estimated_cpu_percent": 27.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_medium.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.55,
+      "label": "Medium",
+      "threads": 8,
+      "workload_type": "medium"
+    },
+    {
+      "baseline_estimated_cpu_percent": 58.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_high.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.72,
+      "label": "High",
+      "threads": 13,
+      "workload_type": "high"
+    }
+  ]
+}

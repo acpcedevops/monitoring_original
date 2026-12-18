@@ -1,0 +1,59 @@
+{
+  "approval_id": "APPROVED-WATO-V4-PILOT-R2",
+  "configs": [
+    {
+      "baseline_id": "WATO-ADAPTIVE",
+      "config_id": "ADAPTIVE",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_a5_complete.json"
+    }
+  ],
+  "controller_event_threshold_percent": 85.0,
+  "cooldown_s": 15,
+  "decision_interval_s": 15,
+  "decision_window_s": 60,
+  "detector_threshold_percent": 80.0,
+  "duration_s": 200,
+  "event_model": "wato-v4-events-v2",
+  "experiment_id": "EXP-WATO-PILOT-V4-R2",
+  "min_decision_window_s": 30,
+  "notes": "Approved WATO V4 re-validation pilot (approval id APPROVED-WATO-V4-PILOT-R2): copy of wato_pilot_v4_matrix.json with a new experiment_id. Identical settings; runs under the fixed code (D1 guard windows in the v2 event plans, D2 iowait-as-idle derivation, D3 non-negative delay matching, D5 validator invariant). Writes only to EXP-WATO-PILOT-V4-R2; EXP-WATO-PILOT-V4 evidence preserved. Purpose: re-test success criterion 3 of WATO_Q1_READINESS_STATUS.md section 6.",
+  "ordering": "block_contemporaneous",
+  "post_apply_settle_s": 10,
+  "remote_target": "REMOTE_TARGET_HOST:9100",
+  "repeats": 1,
+  "seed": 20261210,
+  "target": "node_exporter:9100",
+  "vm_data_path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "warmup_s": 15,
+  "workloads": [
+    {
+      "baseline_estimated_cpu_percent": 7.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_low.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.3,
+      "label": "Low",
+      "threads": 4,
+      "workload_type": "low"
+    },
+    {
+      "baseline_estimated_cpu_percent": 27.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_medium.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.55,
+      "label": "Medium",
+      "threads": 8,
+      "workload_type": "medium"
+    },
+    {
+      "baseline_estimated_cpu_percent": 58.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_high.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.72,
+      "label": "High",
+      "threads": 13,
+      "workload_type": "high"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "configs": [
+    {
+      "baseline_id": "A1_NO_WORKLOAD_AWARENESS",
+      "config_id": "A1",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_a1_no_workload_awareness.json"
+    },
+    {
+      "baseline_id": "A2_NO_QUALITY_FLOOR",
+      "config_id": "A2",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_v4_a6_no_quality_floor.json"
+    },
+    {
+      "baseline_id": "A3_NO_HYSTERESIS",
+      "config_id": "A3",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_a3_no_hysteresis.json"
+    },
+    {
+      "baseline_id": "A4_NO_COOLDOWN",
+      "config_id": "A4",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_a4_no_cooldown.json"
+    },
+    {
+      "baseline_id": "A6_NO_MISSING_CEILING",
+      "config_id": "A6",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_v4_a7_no_missing_ceiling.json"
+    },
+    {
+      "baseline_id": "A7_NO_EVENT_GUARD",
+      "config_id": "A7",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_v4_a8_no_event_guard.json"
+    },
+    {
+      "baseline_id": "WATO-ADAPTIVE",
+      "config_id": "A5",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_v4_a5_complete.json"
+    }
+  ],
+  "controller_event_threshold_percent": 85.0,
+  "cooldown_s": 15,
+  "decision_interval_s": 15,
+  "decision_window_s": 60,
+  "detector_threshold_percent": 80.0,
+  "duration_s": 200,
+  "event_model": "wato-v4-events-v1",
+  "experiment_id": "EXP-WATO-ABLATION-V4",
+  "min_decision_window_s": 30,
+  "notes": "WATO V4 confirmatory ablation: 7 single-factor policies x 3 workloads x 15 repetitions = 315 runs. Closes the V3 High-only coverage gap, the non-contemporaneous ordering gap and the multi-constraint A2 confound. Same windowed event schedule as the main matrix.",
+  "ordering": "block_contemporaneous",
+  "post_apply_settle_s": 10,
+  "remote_target": "REMOTE_TARGET_HOST:9100",
+  "repeats": 15,
+  "seed": 20261210,
+  "target": "node_exporter:9100",
+  "vm_data_path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "warmup_s": 15,
+  "workloads": [
+    {
+      "baseline_estimated_cpu_percent": 7.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_low.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.3,
+      "label": "Low",
+      "threads": 4,
+      "workload_type": "low"
+    },
+    {
+      "baseline_estimated_cpu_percent": 27.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_medium.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.55,
+      "label": "Medium",
+      "threads": 8,
+      "workload_type": "medium"
+    },
+    {
+      "baseline_estimated_cpu_percent": 58.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_high.json",
+      "generator_type": "v4_windowed",
+      "intensity": 0.72,
+      "label": "High",
+      "threads": 13,
+      "workload_type": "high"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "experiment_id": "EXP-WATO-MAIN-V3",
+  "repeats": 5,
+  "seed": 20261202,
+  "duration_s": 120,
+  "warmup_s": 15,
+  "cooldown_s": 15,
+  "decision_interval_s": 15,
+  "decision_window_s": 60,
+  "min_decision_window_s": 30,
+  "post_apply_settle_s": 10,
+  "target": "node_exporter:9100",
+  "remote_target": "REMOTE_TARGET_HOST:9100",
+  "vm_data_path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "configs": [
+    {
+      "config_id": "FIXED-5S",
+      "baseline_id": "WATO-FIXED-5S",
+      "mode": "fixed",
+      "interval_s": 5
+    },
+    {
+      "config_id": "FIXED-10S",
+      "baseline_id": "WATO-FIXED-10S",
+      "mode": "fixed",
+      "interval_s": 10
+    },
+    {
+      "config_id": "FIXED-15S",
+      "baseline_id": "WATO-FIXED-15S",
+      "mode": "fixed",
+      "interval_s": 15
+    },
+    {
+      "config_id": "FIXED-30S",
+      "baseline_id": "WATO-FIXED-30S",
+      "mode": "fixed",
+      "interval_s": 30
+    },
+    {
+      "config_id": "ADAPTIVE",
+      "baseline_id": "WATO-ADAPTIVE",
+      "mode": "adaptive",
+      "interval_s": 5,
+      "policy_path": "../configurations/wato_policy_a5_complete.json"
+    }
+  ],
+  "workloads": [
+    {
+      "workload_type": "low",
+      "label": "Low",
+      "intensity": 0.15,
+      "threads": 1
+    },
+    {
+      "workload_type": "medium",
+      "label": "Medium",
+      "intensity": 0.5,
+      "threads": 8
+    },
+    {
+      "workload_type": "high",
+      "label": "High",
+      "intensity": 0.95,
+      "threads": 16
+    }
+  ]
+}

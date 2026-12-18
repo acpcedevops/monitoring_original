@@ -52,8 +52,10 @@ services:
     restart: unless-stopped
     command:
       - "--path.rootfs=/host"
+      - "--collector.textfile.directory=/var/lib/node_exporter/textfile"
     volumes:
       - /:/host:ro
+      - ./ccto-research/results/textfile:/var/lib/node_exporter/textfile:ro
     expose:
       - "9100"
 

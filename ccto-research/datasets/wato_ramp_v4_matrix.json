@@ -1,0 +1,72 @@
+{
+  "configs": [
+    {
+      "baseline_id": "WATO-ADAPTIVE",
+      "config_id": "A5",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_v4_a5_complete.json"
+    },
+    {
+      "baseline_id": "A3_NO_HYSTERESIS",
+      "config_id": "A3",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_a3_no_hysteresis.json"
+    },
+    {
+      "baseline_id": "A4_NO_COOLDOWN",
+      "config_id": "A4",
+      "interval_s": 5,
+      "mode": "adaptive",
+      "policy_path": "../configurations/wato_policy_a4_no_cooldown.json"
+    }
+  ],
+  "controller_event_threshold_percent": 85.0,
+  "cooldown_s": 15,
+  "decision_interval_s": 15,
+  "decision_window_s": 60,
+  "detector_threshold_percent": 80.0,
+  "duration_s": 200,
+  "event_model": "wato-v4-events-v1",
+  "experiment_id": "EXP-WATO-RAMP-V4",
+  "min_decision_window_s": 30,
+  "notes": "WATO V4 workload-ramp scenario: 3 policies x 3 workloads x 10 repetitions = 90 runs, forcing at least three interval changes per run so hysteresis, cooldown and rollback become observable. Requires the ramp workload mode, which is implemented as a separate generator type and is validated before execution.",
+  "ordering": "block_contemporaneous",
+  "post_apply_settle_s": 10,
+  "remote_target": "REMOTE_TARGET_HOST:9100",
+  "repeats": 10,
+  "seed": 20261210,
+  "target": "node_exporter:9100",
+  "vm_data_path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "warmup_s": 15,
+  "workloads": [
+    {
+      "baseline_estimated_cpu_percent": 7.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_low_ramp.json",
+      "generator_type": "v4_ramp",
+      "intensity": 0.3,
+      "label": "Low",
+      "threads": 4,
+      "workload_type": "low"
+    },
+    {
+      "baseline_estimated_cpu_percent": 27.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_medium_ramp.json",
+      "generator_type": "v4_ramp",
+      "intensity": 0.55,
+      "label": "Medium",
+      "threads": 8,
+      "workload_type": "medium"
+    },
+    {
+      "baseline_estimated_cpu_percent": 58.5,
+      "event_plan_path": "../datasets/v4_event_plans/v4_events_high_ramp.json",
+      "generator_type": "v4_ramp",
+      "intensity": 0.72,
+      "label": "High",
+      "threads": 13,
+      "workload_type": "high"
+    }
+  ]
+}

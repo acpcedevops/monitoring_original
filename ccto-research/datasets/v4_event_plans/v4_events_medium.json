@@ -1,0 +1,80 @@
+{
+  "baseline_load": "baseline",
+  "controller_threshold_percent": 85.0,
+  "design_notes": "Identical window schedule for every workload level so Recall, Precision, FPR, FNR and Detection Delay are identifiable in every condition. The workload level sets the background load; the incident amplitude is held constant so detection differences are attributable to background load. The 12 s short class is shorter than the longest candidate scrape interval (30 s) and therefore reveals scrape-interval aliasing. A 5 s guard window (baseline load) separates every positive window from the negative window that follows it, so the first independent /proc/stat observation inside a negative window can no longer cover the tail of the ending incident (quiescence integrity). The guard time is funded by shortening the preceding positive window, so the schedule still totals 200 s.",
+  "detector_threshold_percent": 80.0,
+  "estimated_cpu_percent": {
+    "baseline": 27.5,
+    "incident": 95.0,
+    "near_threshold": 84.0
+  },
+  "host_cpus": 16,
+  "incident_load": "incident",
+  "loads": {
+    "baseline": {
+      "intensity": 0.55,
+      "threads": 8
+    },
+    "incident": {
+      "intensity": 0.95,
+      "threads": 16
+    },
+    "near_threshold": {
+      "intensity": 0.84,
+      "threads": 16
+    }
+  },
+  "max_candidate_interval_s": 30.0,
+  "plan_version": "wato-v4-events-v2",
+  "windows": [
+    {
+      "class": "quiet",
+      "label": "negative",
+      "load": "baseline",
+      "seconds": 35
+    },
+    {
+      "class": "sustained",
+      "label": "positive",
+      "load": "incident",
+      "seconds": 55
+    },
+    {
+      "class": "guard",
+      "label": "guard",
+      "load": "baseline",
+      "seconds": 5
+    },
+    {
+      "class": "quiet",
+      "label": "negative",
+      "load": "baseline",
+      "seconds": 35
+    },
+    {
+      "class": "short",
+      "label": "positive",
+      "load": "incident",
+      "seconds": 12
+    },
+    {
+      "class": "near_threshold",
+      "label": "positive",
+      "load": "near_threshold",
+      "seconds": 25
+    },
+    {
+      "class": "guard",
+      "label": "guard",
+      "load": "baseline",
+      "seconds": 5
+    },
+    {
+      "class": "quiet",
+      "label": "negative",
+      "load": "baseline",
+      "seconds": 28
+    }
+  ],
+  "workload_level": "medium"
+}

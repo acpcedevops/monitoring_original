@@ -1,0 +1,47 @@
+{
+  "experiment_id": "EXP-WATO-MATRIX-V1",
+  "target": "node_exporter:9100",
+  "remote_target": "REMOTE_TARGET_HOST:9100",
+  "workloads": ["idle", "cpu_spike", "scheduled"],
+  "repeats": 5,
+  "duration_s": 240,
+  "warmup_s": 30,
+  "cooldown_s": 30,
+  "decision_interval_s": 15,
+  "decision_window_s": 60,
+  "intensity": 0.95,
+  "threads": 16,
+  "configs": [
+    {
+      "config_id": "FIXED-5S",
+      "mode": "fixed",
+      "interval_s": 5,
+      "baseline_id": "WATO-FIXED-5S"
+    },
+    {
+      "config_id": "FIXED-10S",
+      "mode": "fixed",
+      "interval_s": 10,
+      "baseline_id": "WATO-FIXED-10S"
+    },
+    {
+      "config_id": "FIXED-15S",
+      "mode": "fixed",
+      "interval_s": 15,
+      "baseline_id": "WATO-FIXED-15S"
+    },
+    {
+      "config_id": "FIXED-30S",
+      "mode": "fixed",
+      "interval_s": 30,
+      "baseline_id": "WATO-FIXED-30S"
+    },
+    {
+      "config_id": "ADAPTIVE",
+      "mode": "adaptive",
+      "interval_s": 30,
+      "baseline_id": "WATO-ADAPTIVE",
+      "policy_path": "../configurations/wato_policy.json"
+    }
+  ]
+}

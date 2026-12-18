@@ -1,0 +1,53 @@
+{
+  "experiment_id": "EXP-WATO-ABLATION-V3",
+  "repeats": 5,
+  "seed": 20261202,
+  "duration_s": 120,
+  "warmup_s": 15,
+  "cooldown_s": 15,
+  "decision_interval_s": 15,
+  "decision_window_s": 60,
+  "min_decision_window_s": 30,
+  "post_apply_settle_s": 10,
+  "target": "node_exporter:9100",
+  "remote_target": "REMOTE_TARGET_HOST:9100",
+  "vm_data_path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "configs": [
+    {
+      "config_id": "A1-NO-WORKLOAD-AWARENESS",
+      "baseline_id": "A1_NO_WORKLOAD_AWARENESS",
+      "mode": "adaptive",
+      "interval_s": 5,
+      "policy_path": "../configurations/wato_policy_a1_no_workload_awareness.json"
+    },
+    {
+      "config_id": "A2-NO-QUALITY-CONSTRAINTS",
+      "baseline_id": "A2_NO_QUALITY_CONSTRAINTS",
+      "mode": "adaptive",
+      "interval_s": 5,
+      "policy_path": "../configurations/wato_policy_a2_no_quality_constraints.json"
+    },
+    {
+      "config_id": "A3-NO-HYSTERESIS",
+      "baseline_id": "A3_NO_HYSTERESIS",
+      "mode": "adaptive",
+      "interval_s": 5,
+      "policy_path": "../configurations/wato_policy_a3_no_hysteresis.json"
+    },
+    {
+      "config_id": "A4-NO-COOLDOWN",
+      "baseline_id": "A4_NO_COOLDOWN",
+      "mode": "adaptive",
+      "interval_s": 5,
+      "policy_path": "../configurations/wato_policy_a4_no_cooldown.json"
+    }
+  ],
+  "workloads": [
+    {
+      "workload_type": "high",
+      "label": "High",
+      "intensity": 0.95,
+      "threads": 16
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "approval_id": "APPROVED-WATO-V4-FAULT",
+  "experiment_id": "EXP-WATO-FAULT-V4",
+  "notes": "Stage 4 rollback fault injection: 3 fault types x 2 fault windows x 2 expected intervals = 12 scenarios. Each scenario applies a deliberately broken collector configuration through the canonical local_config_control apply chain, observes the fault, and asserts the recorded rollback_status == ROLLED_BACK with the live configuration restored and both monitoring targets up.",
+  "operator": "sarin",
+  "scenarios": [
+    {
+      "duration_s": 60,
+      "expected_interval_s": 5,
+      "fault_id": "INVALID_YAML-D60-I5",
+      "fault_type": "invalid_yaml",
+      "run_id": "RUN-WATO-FAULT-INVALID_YAML-D60-I5"
+    },
+    {
+      "duration_s": 60,
+      "expected_interval_s": 30,
+      "fault_id": "INVALID_YAML-D60-I30",
+      "fault_type": "invalid_yaml",
+      "run_id": "RUN-WATO-FAULT-INVALID_YAML-D60-I30"
+    },
+    {
+      "duration_s": 180,
+      "expected_interval_s": 5,
+      "fault_id": "INVALID_YAML-D180-I5",
+      "fault_type": "invalid_yaml",
+      "run_id": "RUN-WATO-FAULT-INVALID_YAML-D180-I5"
+    },
+    {
+      "duration_s": 180,
+      "expected_interval_s": 30,
+      "fault_id": "INVALID_YAML-D180-I30",
+      "fault_type": "invalid_yaml",
+      "run_id": "RUN-WATO-FAULT-INVALID_YAML-D180-I30"
+    },
+    {
+      "duration_s": 60,
+      "expected_interval_s": 5,
+      "fault_id": "INVALID_INTERVAL-D60-I5",
+      "fault_type": "invalid_interval",
+      "run_id": "RUN-WATO-FAULT-INVALID_INTERVAL-D60-I5"
+    },
+    {
+      "duration_s": 60,
+      "expected_interval_s": 30,
+      "fault_id": "INVALID_INTERVAL-D60-I30",
+      "fault_type": "invalid_interval",
+      "run_id": "RUN-WATO-FAULT-INVALID_INTERVAL-D60-I30"
+    },
+    {
+      "duration_s": 180,
+      "expected_interval_s": 5,
+      "fault_id": "INVALID_INTERVAL-D180-I5",
+      "fault_type": "invalid_interval",
+      "run_id": "RUN-WATO-FAULT-INVALID_INTERVAL-D180-I5"
+    },
+    {
+      "duration_s": 180,
+      "expected_interval_s": 30,
+      "fault_id": "INVALID_INTERVAL-D180-I30",
+      "fault_type": "invalid_interval",
+      "run_id": "RUN-WATO-FAULT-INVALID_INTERVAL-D180-I30"
+    },
+    {
+      "duration_s": 60,
+      "expected_interval_s": 5,
+      "fault_id": "UNREACHABLE_ENDPOINT-D60-I5",
+      "fault_type": "unreachable_endpoint",
+      "run_id": "RUN-WATO-FAULT-UNREACHABLE_ENDPOINT-D60-I5"
+    },
+    {
+      "duration_s": 60,
+      "expected_interval_s": 30,
+      "fault_id": "UNREACHABLE_ENDPOINT-D60-I30",
+      "fault_type": "unreachable_endpoint",
+      "run_id": "RUN-WATO-FAULT-UNREACHABLE_ENDPOINT-D60-I30"
+    },
+    {
+      "duration_s": 180,
+      "expected_interval_s": 5,
+      "fault_id": "UNREACHABLE_ENDPOINT-D180-I5",
+      "fault_type": "unreachable_endpoint",
+      "run_id": "RUN-WATO-FAULT-UNREACHABLE_ENDPOINT-D180-I5"
+    },
+    {
+      "duration_s": 180,
+      "expected_interval_s": 30,
+      "fault_id": "UNREACHABLE_ENDPOINT-D180-I30",
+      "fault_type": "unreachable_endpoint",
+      "run_id": "RUN-WATO-FAULT-UNREACHABLE_ENDPOINT-D180-I30"
+    }
+  ],
+  "seed": 20261210
+}
