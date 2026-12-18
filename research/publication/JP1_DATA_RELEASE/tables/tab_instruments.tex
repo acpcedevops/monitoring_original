@@ -1,0 +1,17 @@
+\caption{The measurement instruments and what each one is used for. The detector and the ground truth share no data source.}
+\label{tab:instruments}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.1910\textwidth}p{0.3247\textwidth}p{0.1050\textwidth}p{0.2960\textwidth}@{}}
+\toprule
+Instrument & What is measured & Resolution & Used for \\
+\midrule
+Independent ground truth & aggregate CPU utilisation from /proc/stat & 0.5 s & detection recall, precision, false-positive and false-negative rates, detection delay \\
+Detector & the collector's own metric, as an operator would see it & per sample & the detections that the quality constraint is supposed to protect \\
+Monitoring overhead & per-process CPU and resident memory for the collector, storage and visualisation layers & 1 s & monitoring CPU percentage, peak resident memory \\
+Telemetry volume & observed samples per run & per sample & the cost side of the trade-off \\
+Query latency & collector query latency p50 and p95 & per query & the latency the monitoring stack itself experiences \\
+Storage growth & signed volume delta of the storage layer & per run & the storage cost of the telemetry retained \\
+Network volume & namespace network counters of the monitoring stack & per sample & not measurable in this environment - the counters read zero \\
+Configuration changes & apply audit: requested interval, checksummed candidate and backup, restart result, verification status & per apply & the recovery property and the interval trajectory of each run \\
+\bottomrule
+\end{tabular}

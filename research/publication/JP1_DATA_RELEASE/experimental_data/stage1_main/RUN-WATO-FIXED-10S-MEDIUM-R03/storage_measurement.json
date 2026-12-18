@@ -1,0 +1,54 @@
+{
+  "after_bytes": "",
+  "after_note": "path access: [Errno 13] Permission denied: '/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data'; /usr/bin/sudo -n /usr/bin/du -sb /var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data => sudo: a password is required; /usr/bin/du -sb /var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data => /usr/bin/du: cannot access '/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data': Permission denied; docker exec victoriametrics => permission denied while trying to connect to the docker API at unix:///var/run/docker.sock",
+  "after_status": "NOT_VERIFIED",
+  "after_vm": {
+    "retention": {
+      "metrics": [
+        "vm_next_retention_seconds 774908",
+        "vm_app_version{version=\"victoria-metrics-20250912-132726-tags-v1.126.0-0-gaa429631a6\", short_version=\"v1.126.0\"} 1",
+        "flag{name=\"retentionPeriod\", value=\"1\", is_set=\"false\"} 1",
+        "flag{name=\"retentionTimezoneOffset\", value=\"0s\", is_set=\"false\"} 1"
+      ],
+      "source": "http://localhost:8428/metrics",
+      "status": "VERIFIED"
+    },
+    "tsdb": {
+      "source": "http://localhost:8428/api/v1/status/tsdb",
+      "status": "VERIFIED",
+      "total_label_value_pairs": 6866,
+      "total_series": 1615
+    }
+  },
+  "before_bytes": "",
+  "before_note": "path access: [Errno 13] Permission denied: '/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data'; /usr/bin/sudo -n /usr/bin/du -sb /var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data => sudo: a password is required; /usr/bin/du -sb /var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data => /usr/bin/du: cannot access '/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data': Permission denied; docker exec victoriametrics => permission denied while trying to connect to the docker API at unix:///var/run/docker.sock",
+  "before_status": "NOT_VERIFIED",
+  "before_vm": {
+    "retention": {
+      "metrics": [
+        "vm_next_retention_seconds 775134",
+        "vm_app_version{version=\"victoria-metrics-20250912-132726-tags-v1.126.0-0-gaa429631a6\", short_version=\"v1.126.0\"} 1",
+        "flag{name=\"retentionPeriod\", value=\"1\", is_set=\"false\"} 1",
+        "flag{name=\"retentionTimezoneOffset\", value=\"0s\", is_set=\"false\"} 1"
+      ],
+      "source": "http://localhost:8428/metrics",
+      "status": "VERIFIED"
+    },
+    "tsdb": {
+      "source": "http://localhost:8428/api/v1/status/tsdb",
+      "status": "VERIFIED",
+      "total_label_value_pairs": 6860,
+      "total_series": 1614
+    }
+  },
+  "delta_bytes": "",
+  "delta_mb": "",
+  "delta_mb_per_hour": "",
+  "duration_s": 225.636125,
+  "ended_utc": "2026-12-05T04:44:53.123Z",
+  "method": "du -sb apparent bytes on the VictoriaMetrics Docker volume before and after the measured run; TSDB and retention metrics recorded separately",
+  "path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "series_delta": 1,
+  "started_utc": "2026-12-05T04:41:07.487Z",
+  "status": "NOT_VERIFIED"
+}

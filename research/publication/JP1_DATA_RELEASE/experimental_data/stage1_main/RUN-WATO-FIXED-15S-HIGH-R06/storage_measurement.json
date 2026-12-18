@@ -1,0 +1,54 @@
+{
+  "after_bytes": 43035507,
+  "after_note": "measured_by:docker exec victoriametrics du -sb /victoria-metrics-data",
+  "after_status": "VERIFIED",
+  "after_vm": {
+    "retention": {
+      "metrics": [
+        "vm_next_retention_seconds 836061",
+        "vm_app_version{version=\"victoria-metrics-20250912-132726-tags-v1.126.0-0-gaa429631a6\", short_version=\"v1.126.0\"} 1",
+        "flag{name=\"retentionPeriod\", value=\"1\", is_set=\"false\"} 1",
+        "flag{name=\"retentionTimezoneOffset\", value=\"0s\", is_set=\"false\"} 1"
+      ],
+      "source": "http://localhost:8428/metrics",
+      "status": "VERIFIED"
+    },
+    "tsdb": {
+      "source": "http://localhost:8428/api/v1/status/tsdb",
+      "status": "VERIFIED",
+      "total_label_value_pairs": 6983,
+      "total_series": 1634
+    }
+  },
+  "before_bytes": 42945820,
+  "before_note": "measured_by:docker exec victoriametrics du -sb /victoria-metrics-data",
+  "before_status": "VERIFIED",
+  "before_vm": {
+    "retention": {
+      "metrics": [
+        "vm_next_retention_seconds 836287",
+        "vm_app_version{version=\"victoria-metrics-20250912-132726-tags-v1.126.0-0-gaa429631a6\", short_version=\"v1.126.0\"} 1",
+        "flag{name=\"retentionPeriod\", value=\"1\", is_set=\"false\"} 1",
+        "flag{name=\"retentionTimezoneOffset\", value=\"0s\", is_set=\"false\"} 1"
+      ],
+      "source": "http://localhost:8428/metrics",
+      "status": "VERIFIED"
+    },
+    "tsdb": {
+      "source": "http://localhost:8428/api/v1/status/tsdb",
+      "status": "VERIFIED",
+      "total_label_value_pairs": 6977,
+      "total_series": 1633
+    }
+  },
+  "delta_bytes": 89687,
+  "delta_mb": 0.085532,
+  "delta_mb_per_hour": 1.364563,
+  "duration_s": 225.651664,
+  "ended_utc": "2026-12-04T11:45:39.544Z",
+  "method": "du -sb apparent bytes on the VictoriaMetrics Docker volume before and after the measured run; TSDB and retention metrics recorded separately",
+  "path": "/var/snap/docker/common/var-lib-docker/volumes/monitoring-setup_vm_data/_data",
+  "series_delta": 1,
+  "started_utc": "2026-12-04T11:41:53.893Z",
+  "status": "VERIFIED"
+}

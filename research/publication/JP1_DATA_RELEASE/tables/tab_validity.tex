@@ -1,0 +1,13 @@
+\caption{Validity ledger: every invalid or incomplete attempt was quarantined, preserved and re-executed; none was accepted silently. Counts are read from the per-stage archive registers.}
+\label{tab:validity}
+\begin{tabular}{@{}p{0.1580\textwidth}p{0.1106\textwidth}p{0.2212\textwidth}p{0.1580\textwidth}p{0.1422\textwidth}@{}}
+\toprule
+Stage & Registered attempts & Reason & Recovery & Final state \\
+\midrule
+Stage 1 (main) & 13 entries (8 invalid, 1 second attempt, 3 partial, 1 failed) & ground-truth quiescence; missing evidence & all re-executed under the same protocol & 225/225 INCLUDED \\
+Stage 2 (ablation) & 11 runs, 12 attempts (plus 1 orphan) & ground-truth quiescence & 12/12 re-executions passed; orphan reconciled & 315/315 INCLUDED \\
+Stage 3 (ramp) & 0 & -- & -- & 90/90 INCLUDED \\
+Stage 4 (fault) & 0 & -- & -- & 12/12 scenarios INCLUDED with automatic rollback \\
+Stage 5 (analysis) & 0 & -- & -- & 0 checksum mismatches over 8,640 entries \\
+\bottomrule
+\end{tabular}

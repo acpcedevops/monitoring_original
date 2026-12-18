@@ -1,0 +1,22 @@
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Fault-injection outcomes: every scenario was detected, rolled back automatically with a checksum-verified restoration, and left the collector and both monitoring targets healthy.}
+\label{tab:faults}
+\begin{tabular}{@{}p{0.1262\textwidth}p{0.0926\textwidth}p{0.1010\textwidth}p{0.1094\textwidth}p{0.0841\textwidth}p{0.1094\textwidth}p{0.1094\textwidth}p{0.1094\textwidth}@{}}
+\toprule
+Fault & Window & Interval & Rollback & Included & Visible & Restored & Targets \\
+\midrule
+invalid interval & D180 s & I30 s & rolled back & included & yes & yes & yes \\
+invalid interval & D180 s & I5 s & rolled back & included & yes & yes & yes \\
+invalid interval & D60 s & I30 s & rolled back & included & yes & yes & yes \\
+invalid interval & D60 s & I5 s & rolled back & included & yes & yes & yes \\
+invalid yaml & D180 s & I30 s & rolled back & included & yes & yes & yes \\
+invalid yaml & D180 s & I5 s & rolled back & included & yes & yes & yes \\
+invalid yaml & D60 s & I30 s & rolled back & included & yes & yes & yes \\
+invalid yaml & D60 s & I5 s & rolled back & included & yes & yes & yes \\
+unreachable endpoint & D180 s & I30 s & rolled back & included & yes & yes & yes \\
+unreachable endpoint & D180 s & I5 s & rolled back & included & yes & yes & yes \\
+unreachable endpoint & D60 s & I30 s & rolled back & included & yes & yes & yes \\
+unreachable endpoint & D60 s & I5 s & rolled back & included & yes & yes & yes \\
+\bottomrule
+\end{tabular}

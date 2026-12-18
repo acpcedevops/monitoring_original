@@ -1,0 +1,20 @@
+\caption{Every claim of this paper, the measurement behind it and its support status. The last three rows are claims the paper deliberately does not make. The full comparative evaluation of efficiency and detection quality is reported separately in the companion journal paper.}
+\label{tab:claims}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.2366\textwidth}p{0.2464\textwidth}p{0.2661\textwidth}p{0.1676\textwidth}@{}}
+\toprule
+Claim & Measured outcome & Basis & Status \\
+\midrule
+The interval is a decision taken under constraints, and the constraints held & feasible set never empty in 2{,}721 decisions; largest feasible interval chosen except the 450 first decisions; 0 rollbacks & per-candidate feasibility flags in every decision record of the 450 controller runs & Supported \\
+The binding constraints are the event guard and the quality floor & 3{,}862 and 2{,}099 rejected candidates; budget, missing, latency and overhead ceilings never binding & same audit, 10{,}884 candidate evaluations & Supported \\
+Two mechanisms carry the telemetry saving & workload awareness $-34.3$\,\% samples; event guard $-14.1$\,\% samples & Holm-adjusted $p=1.2\times10^{-7}$ and $7.5\times10^{-7}$ & Supported \\
+Three mechanisms are inert in this evidence base & hysteresis, cooldown, missing-sample ceiling: no detectable effect & all $|d_z|<0.4$, Holm-adjusted $p\geq0.69$; MDE 0.647 samples & Null result, reported \\
+The transition regime is stable & 315 ramp applies, repeated re-decisions, no constraint violation, no rollback & ramp stage, 90 runs, three policies & Supported \\
+The configuration path is recoverable & 12 of 12 injected fault scenarios rolled back automatically with a SHA-256 match & fault-injection stage, three fault classes & Supported \\
+The decision itself is cheap & $\sim$100 arithmetic operations per decision; controller CPU not separable from the collector's & decision latency recorded in every run & Supported \\
+The cost side is a trade-off, not a free saving & more samples than the 10--30\,s arms, fewer than the 5\,s arm; 5--6\,s more delay than the 5\,s arm & paired $n=45$ per arm; full comparison in the companion paper & Supported, and bounded \\
+The quality proxy predicts monitoring quality & not measured: the validation programme is in progress (71 of 180 runs at the time of writing) & no verdict file exists & NOT CLAIMED \\
+The controller reduces network traffic & not measured: the namespace counters read zero for every run & no contrast can be formed & NOT CLAIMED \\
+The result generalises across hosts & one 16-core host with one local and one remote target & the environment is not a replicate & NOT CLAIMED \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,993 @@
+{
+  "apply_records": [
+    {
+      "applied_sha256": "870173c0893771792d6d57f6f308b5a16be7cd6a3777efef09f95e8f28b92289",
+      "apply_status": "APPLIED",
+      "approval_id": "APPROVED-WATO-V4-RAMP",
+      "backup_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/staging/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08-DEC-RUN-WATO-A3-MEDIUM-R08-INITIAL/backup/otel-config.yaml",
+      "backup_sha256": "9c43a8a54689a582f7590cbfc886376af5d4bca52178cd420f7157d93ae1393a",
+      "candidate_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/candidates/DEC-RUN-WATO-A3-MEDIUM-R08-INITIAL.yaml",
+      "candidate_sha256": "870173c0893771792d6d57f6f308b5a16be7cd6a3777efef09f95e8f28b92289",
+      "completed_at_utc": "2026-12-12T15:29:22.209Z",
+      "created_at_utc": "2026-12-12T15:28:51.671Z",
+      "current_interval_s": 30.0,
+      "decision_id": "DEC-RUN-WATO-A3-MEDIUM-R08-INITIAL",
+      "expected_interval_s": 5.0,
+      "experiment_id": "EXP-WATO-RAMP-V4",
+      "live_config_path": "/home/sarin/Music/monitoring-setup/otel-config.yaml",
+      "operator": "sarin",
+      "outcome": "APPLIED",
+      "reason": "WATO_INITIAL_INTERVAL",
+      "reload_method": "docker restart otel-collector",
+      "requested_interval_s": 5.0,
+      "restart": {
+        "command": "/usr/bin/sudo -n /snap/bin/docker restart otel-collector",
+        "returncode": 0,
+        "status": "VERIFIED",
+        "stderr": "",
+        "stdout": "otel-collector"
+      },
+      "run_id": "RUN-WATO-A3-MEDIUM-R08",
+      "verification": {
+        "cadence_source": "collector_scrape_timestamps",
+        "details": [
+          {
+            "attempt": 1,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "empty_window",
+              "first_timestamp_unix_s": "",
+              "last_timestamp_unix_s": "",
+              "median_delta_s": "",
+              "timestamp_count": 0,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089332,
+              "window_start_unix_s": 1797089332
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:28:52.166Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 2,
+            "cadence_delta_count": 1,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 1,
+              "error": "",
+              "first_timestamp_unix_s": 1797089337,
+              "last_timestamp_unix_s": 1797089342,
+              "median_delta_s": 5,
+              "timestamp_count": 2,
+              "unique_deltas_s": [
+                5
+              ],
+              "window_end_unix_s": 1797089347,
+              "window_start_unix_s": 1797089332
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:29:07.183Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 3,
+            "cadence_delta_count": 4,
+            "cadence_enough_samples": true,
+            "cadence_ok": true,
+            "local_cadence": {
+              "delta_count": 4,
+              "error": "",
+              "first_timestamp_unix_s": 1797089337,
+              "last_timestamp_unix_s": 1797089357,
+              "median_delta_s": 5.0,
+              "timestamp_count": 5,
+              "unique_deltas_s": [
+                5
+              ],
+              "window_end_unix_s": 1797089362,
+              "window_start_unix_s": 1797089332
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:29:22.202Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          }
+        ],
+        "status": "VERIFIED"
+      },
+      "verification_status": "VERIFIED"
+    },
+    {
+      "applied_sha256": "ed053827c5032346f51c31cd82635676a1b5b2abffe0a2475ab9d4163a34a656",
+      "apply_status": "APPLIED",
+      "approval_id": "APPROVED-WATO-V4-RAMP",
+      "backup_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/staging/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08-DEC-RUN-WATO-A3-MEDIUM-R08-002/backup/otel-config.yaml",
+      "backup_sha256": "870173c0893771792d6d57f6f308b5a16be7cd6a3777efef09f95e8f28b92289",
+      "candidate_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/candidates/DEC-RUN-WATO-A3-MEDIUM-R08-002.yaml",
+      "candidate_sha256": "ed053827c5032346f51c31cd82635676a1b5b2abffe0a2475ab9d4163a34a656",
+      "completed_at_utc": "2026-12-12T15:31:08.575Z",
+      "configuration_apply_latency_ms": 45998.139736,
+      "created_at_utc": "2026-12-12T15:30:22.585Z",
+      "current_interval_s": 5.0,
+      "decision_id": "DEC-RUN-WATO-A3-MEDIUM-R08-002",
+      "expected_interval_s": 10.0,
+      "experiment_id": "EXP-WATO-RAMP-V4",
+      "live_config_path": "/home/sarin/Music/monitoring-setup/otel-config.yaml",
+      "operator": "sarin",
+      "outcome": "APPLIED",
+      "reason": "WATO_ADAPTIVE_CHANGE",
+      "reload_method": "docker restart otel-collector",
+      "requested_interval_s": 10.0,
+      "restart": {
+        "command": "/usr/bin/sudo -n /snap/bin/docker restart otel-collector",
+        "returncode": 0,
+        "status": "VERIFIED",
+        "stderr": "",
+        "stdout": "otel-collector"
+      },
+      "run_id": "RUN-WATO-A3-MEDIUM-R08",
+      "verification": {
+        "cadence_source": "collector_scrape_timestamps",
+        "details": [
+          {
+            "attempt": 1,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "empty_window",
+              "first_timestamp_unix_s": "",
+              "last_timestamp_unix_s": "",
+              "median_delta_s": "",
+              "timestamp_count": 0,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089423,
+              "window_start_unix_s": 1797089423
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:30:23.494Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 2,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "",
+              "first_timestamp_unix_s": 1797089434,
+              "last_timestamp_unix_s": 1797089434,
+              "median_delta_s": "",
+              "timestamp_count": 1,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089438,
+              "window_start_unix_s": 1797089423
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:30:38.516Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 3,
+            "cadence_delta_count": 1,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 1,
+              "error": "",
+              "first_timestamp_unix_s": 1797089434,
+              "last_timestamp_unix_s": 1797089444,
+              "median_delta_s": 10,
+              "timestamp_count": 2,
+              "unique_deltas_s": [
+                10
+              ],
+              "window_end_unix_s": 1797089453,
+              "window_start_unix_s": 1797089423
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:30:53.541Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 4,
+            "cadence_delta_count": 3,
+            "cadence_enough_samples": true,
+            "cadence_ok": true,
+            "local_cadence": {
+              "delta_count": 3,
+              "error": "",
+              "first_timestamp_unix_s": 1797089434,
+              "last_timestamp_unix_s": 1797089464,
+              "median_delta_s": 10,
+              "timestamp_count": 4,
+              "unique_deltas_s": [
+                10
+              ],
+              "window_end_unix_s": 1797089468,
+              "window_start_unix_s": 1797089423
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:31:08.572Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          }
+        ],
+        "status": "VERIFIED"
+      },
+      "verification_status": "VERIFIED"
+    },
+    {
+      "applied_sha256": "aca16724dbc2a518616067df0d522a9d0d130ce4d11dc92e800fe9b1b675c49f",
+      "apply_status": "APPLIED",
+      "approval_id": "APPROVED-WATO-V4-RAMP",
+      "backup_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/staging/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08-DEC-RUN-WATO-A3-MEDIUM-R08-007/backup/otel-config.yaml",
+      "backup_sha256": "ed053827c5032346f51c31cd82635676a1b5b2abffe0a2475ab9d4163a34a656",
+      "candidate_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/candidates/DEC-RUN-WATO-A3-MEDIUM-R08-007.yaml",
+      "candidate_sha256": "aca16724dbc2a518616067df0d522a9d0d130ce4d11dc92e800fe9b1b675c49f",
+      "completed_at_utc": "2026-12-12T15:33:54.304Z",
+      "configuration_apply_latency_ms": 60564.226148,
+      "created_at_utc": "2026-12-12T15:32:53.743Z",
+      "current_interval_s": 10.0,
+      "decision_id": "DEC-RUN-WATO-A3-MEDIUM-R08-007",
+      "expected_interval_s": 15.0,
+      "experiment_id": "EXP-WATO-RAMP-V4",
+      "live_config_path": "/home/sarin/Music/monitoring-setup/otel-config.yaml",
+      "operator": "sarin",
+      "outcome": "APPLIED",
+      "reason": "WATO_ADAPTIVE_CHANGE",
+      "reload_method": "docker restart otel-collector",
+      "requested_interval_s": 15.0,
+      "restart": {
+        "command": "/usr/bin/sudo -n /snap/bin/docker restart otel-collector",
+        "returncode": 0,
+        "status": "VERIFIED",
+        "stderr": "",
+        "stdout": "otel-collector"
+      },
+      "run_id": "RUN-WATO-A3-MEDIUM-R08",
+      "verification": {
+        "cadence_source": "collector_scrape_timestamps",
+        "details": [
+          {
+            "attempt": 1,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "empty_window",
+              "first_timestamp_unix_s": "",
+              "last_timestamp_unix_s": "",
+              "median_delta_s": "",
+              "timestamp_count": 0,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089574,
+              "window_start_unix_s": 1797089574
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:32:54.216Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 2,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "no_samples_in_window",
+              "first_timestamp_unix_s": "",
+              "last_timestamp_unix_s": "",
+              "median_delta_s": "",
+              "timestamp_count": 0,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089589,
+              "window_start_unix_s": 1797089574
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:33:09.232Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 3,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "",
+              "first_timestamp_unix_s": 1797089594,
+              "last_timestamp_unix_s": 1797089594,
+              "median_delta_s": "",
+              "timestamp_count": 1,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089604,
+              "window_start_unix_s": 1797089574
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:33:24.252Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 4,
+            "cadence_delta_count": 1,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 1,
+              "error": "",
+              "first_timestamp_unix_s": 1797089594,
+              "last_timestamp_unix_s": 1797089609,
+              "median_delta_s": 15,
+              "timestamp_count": 2,
+              "unique_deltas_s": [
+                15
+              ],
+              "window_end_unix_s": 1797089619,
+              "window_start_unix_s": 1797089574
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:33:39.271Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 5,
+            "cadence_delta_count": 2,
+            "cadence_enough_samples": true,
+            "cadence_ok": true,
+            "local_cadence": {
+              "delta_count": 2,
+              "error": "",
+              "first_timestamp_unix_s": 1797089594,
+              "last_timestamp_unix_s": 1797089624,
+              "median_delta_s": 15.0,
+              "timestamp_count": 3,
+              "unique_deltas_s": [
+                15
+              ],
+              "window_end_unix_s": 1797089634,
+              "window_start_unix_s": 1797089574
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:33:54.289Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          }
+        ],
+        "status": "VERIFIED"
+      },
+      "verification_status": "VERIFIED"
+    },
+    {
+      "applied_sha256": "688b46dfaef8a37977b5dcfb46d44707d913d8c375dc1eaaa21c496fbfd0cf5f",
+      "apply_status": "APPLIED",
+      "approval_id": "APPROVED-WATO-V4-RAMP",
+      "backup_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/staging/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08-DEC-RUN-WATO-A3-MEDIUM-R08-RESTORE/backup/otel-config.yaml",
+      "backup_sha256": "aca16724dbc2a518616067df0d522a9d0d130ce4d11dc92e800fe9b1b675c49f",
+      "candidate_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/candidates/DEC-RUN-WATO-A3-MEDIUM-R08-RESTORE.yaml",
+      "candidate_sha256": "688b46dfaef8a37977b5dcfb46d44707d913d8c375dc1eaaa21c496fbfd0cf5f",
+      "completed_at_utc": "2026-12-12T15:35:40.202Z",
+      "created_at_utc": "2026-12-12T15:34:09.636Z",
+      "current_interval_s": 15.0,
+      "decision_id": "DEC-RUN-WATO-A3-MEDIUM-R08-RESTORE",
+      "expected_interval_s": 30.0,
+      "experiment_id": "EXP-WATO-RAMP-V4",
+      "live_config_path": "/home/sarin/Music/monitoring-setup/otel-config.yaml",
+      "operator": "sarin",
+      "outcome": "APPLIED",
+      "reason": "WATO_RESTORE_BASELINE",
+      "reload_method": "docker restart otel-collector",
+      "requested_interval_s": 30.0,
+      "restart": {
+        "command": "/usr/bin/sudo -n /snap/bin/docker restart otel-collector",
+        "returncode": 0,
+        "status": "VERIFIED",
+        "stderr": "",
+        "stdout": "otel-collector"
+      },
+      "run_id": "RUN-WATO-A3-MEDIUM-R08",
+      "verification": {
+        "cadence_source": "collector_scrape_timestamps",
+        "details": [
+          {
+            "attempt": 1,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "empty_window",
+              "first_timestamp_unix_s": "",
+              "last_timestamp_unix_s": "",
+              "median_delta_s": "",
+              "timestamp_count": 0,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089650,
+              "window_start_unix_s": 1797089650
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:34:10.098Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 2,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "no_samples_in_window",
+              "first_timestamp_unix_s": "",
+              "last_timestamp_unix_s": "",
+              "median_delta_s": "",
+              "timestamp_count": 0,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089665,
+              "window_start_unix_s": 1797089650
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:34:25.116Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 3,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "",
+              "first_timestamp_unix_s": 1797089663,
+              "last_timestamp_unix_s": 1797089663,
+              "median_delta_s": "",
+              "timestamp_count": 1,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089680,
+              "window_start_unix_s": 1797089650
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:34:40.133Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 4,
+            "cadence_delta_count": 0,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 0,
+              "error": "",
+              "first_timestamp_unix_s": 1797089663,
+              "last_timestamp_unix_s": 1797089663,
+              "median_delta_s": "",
+              "timestamp_count": 1,
+              "unique_deltas_s": [],
+              "window_end_unix_s": 1797089695,
+              "window_start_unix_s": 1797089650
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:34:55.151Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 5,
+            "cadence_delta_count": 1,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 1,
+              "error": "",
+              "first_timestamp_unix_s": 1797089663,
+              "last_timestamp_unix_s": 1797089693,
+              "median_delta_s": 30,
+              "timestamp_count": 2,
+              "unique_deltas_s": [
+                30
+              ],
+              "window_end_unix_s": 1797089710,
+              "window_start_unix_s": 1797089650
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:35:10.169Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 6,
+            "cadence_delta_count": 1,
+            "cadence_enough_samples": false,
+            "cadence_ok": false,
+            "local_cadence": {
+              "delta_count": 1,
+              "error": "",
+              "first_timestamp_unix_s": 1797089663,
+              "last_timestamp_unix_s": 1797089693,
+              "median_delta_s": 30,
+              "timestamp_count": 2,
+              "unique_deltas_s": [
+                30
+              ],
+              "window_end_unix_s": 1797089725,
+              "window_start_unix_s": 1797089650
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:35:25.178Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          },
+          {
+            "attempt": 7,
+            "cadence_delta_count": 2,
+            "cadence_enough_samples": true,
+            "cadence_ok": true,
+            "local_cadence": {
+              "delta_count": 2,
+              "error": "",
+              "first_timestamp_unix_s": 1797089663,
+              "last_timestamp_unix_s": 1797089723,
+              "median_delta_s": 30.0,
+              "timestamp_count": 3,
+              "unique_deltas_s": [
+                30
+              ],
+              "window_end_unix_s": 1797089740,
+              "window_start_unix_s": 1797089650
+            },
+            "local_up": [
+              "1"
+            ],
+            "observed_at_utc": "2026-12-12T15:35:40.195Z",
+            "remote_up": [
+              "1"
+            ],
+            "up_ok": true,
+            "vm_health": "VERIFIED"
+          }
+        ],
+        "status": "VERIFIED"
+      },
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "checksums": {
+    "apply_audit.json": "c34086873268ea300cca5f6e4934fb0831afd4726285e2e350e5a1684b2c6088",
+    "decision_latency.csv": "92634acde40d0c166aa56b337ffb81090f648e3d2748676436a6a4a1373d97e3",
+    "decision_log.jsonl": "a615087cd6ac47b985d2749a59a0768915d9d4a7a24ca301127fc14d18967555",
+    "events.csv": "25f685f42a01c21d7bbaee4b8b77b0afa9e6a52a9a6c1bdc01386f206a6185db",
+    "ground_truth_cpu.csv": "4b5e307d48e8a6a79423b61fef91008709ebfc36367865c777e0e85054d1b5d3",
+    "ground_truth_events.csv": "271704904a340eb25bcd92a58c346a1201bd8bc569b4428620b13b4588829c98",
+    "ground_truth_metrics.json": "5f14e16cc98cfe933f5f06008ecd7209d0ccd23845c42eba74471c54fc266969",
+    "overhead.csv": "1c91a47989509e94ac963950107ade95d41fede0ab9509298af3e6026c65ee0a",
+    "query_latency.csv": "43cdbb2fbf87235955e0d215db6cc2449bd06b7ca327ce6437512045bdfea1fa",
+    "raw_samples.csv": "5ccf8adfcd959221c059814775a79b6cbdada3b1381e731c55ba5ea1d79e5044",
+    "resource_samples.csv": "51d6514e233a1ceea1785de6ac5ac011fa1e6222f21c5af72f49f89e98f06c93",
+    "resource_summary.json": "c608d75a3fb2decbe0b027999974af5808fdf652524025707d261910802d7f69",
+    "run_summary.json": "3a9d20c3fa771a055ab950b3ea7720d4096e5597be3c001290e8797293cfa8fa",
+    "storage_measurement.json": "a34fe3464857fa318feb535c6da9907e2e213ae789477b9ed37797f84ea343c8"
+  },
+  "cooldown_s": 15.0,
+  "decision_interval_s": 15.0,
+  "decision_window_s": 60.0,
+  "docker_preflight": {
+    "command": "/usr/bin/sudo -n /snap/bin/docker ps --format {{.Names}}",
+    "containers": [
+      "node_exporter",
+      "grafana",
+      "otel-collector",
+      "victoriametrics"
+    ],
+    "returncode": 0,
+    "status": "VERIFIED",
+    "stderr": ""
+  },
+  "duration_s": 200.0,
+  "ended_at_utc": "2026-12-12T15:34:09.536Z",
+  "evidence_class": "new_wato_live_experiment",
+  "experiment_id": "EXP-WATO-RAMP-V4",
+  "initial_interval_s": 5.0,
+  "live_config_path": "/home/sarin/Music/monitoring-setup/otel-config.yaml",
+  "live_config_sha256_after": "688b46dfaef8a37977b5dcfb46d44707d913d8c375dc1eaaa21c496fbfd0cf5f",
+  "live_config_sha256_before": "9c43a8a54689a582f7590cbfc886376af5d4bca52178cd420f7157d93ae1393a",
+  "min_decision_window_s": 30.0,
+  "mode": "adaptive",
+  "not_legacy_ccto": true,
+  "policy_checksum": "90f8d36b9901fecaa09600e126d44a72c2f0ca9d6ae8b331d29326b65005a86d",
+  "policy_path": "/home/sarin/Music/monitoring-setup/ccto-research/configurations/wato_policy_a3_no_hysteresis.json",
+  "post_apply_settle_s": 10.0,
+  "remote_target": "52.202.89.90:9100",
+  "remote_target_unchanged": true,
+  "restore_record": {
+    "applied_sha256": "688b46dfaef8a37977b5dcfb46d44707d913d8c375dc1eaaa21c496fbfd0cf5f",
+    "apply_status": "APPLIED",
+    "approval_id": "APPROVED-WATO-V4-RAMP",
+    "backup_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/staging/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08-DEC-RUN-WATO-A3-MEDIUM-R08-RESTORE/backup/otel-config.yaml",
+    "backup_sha256": "aca16724dbc2a518616067df0d522a9d0d130ce4d11dc92e800fe9b1b675c49f",
+    "candidate_path": "/home/sarin/Music/monitoring-setup/research/evidence/new_wato_live_experiments/EXP-WATO-RAMP-V4/RUN-WATO-A3-MEDIUM-R08/candidates/DEC-RUN-WATO-A3-MEDIUM-R08-RESTORE.yaml",
+    "candidate_sha256": "688b46dfaef8a37977b5dcfb46d44707d913d8c375dc1eaaa21c496fbfd0cf5f",
+    "completed_at_utc": "2026-12-12T15:35:40.202Z",
+    "created_at_utc": "2026-12-12T15:34:09.636Z",
+    "current_interval_s": 15.0,
+    "decision_id": "DEC-RUN-WATO-A3-MEDIUM-R08-RESTORE",
+    "expected_interval_s": 30.0,
+    "experiment_id": "EXP-WATO-RAMP-V4",
+    "live_config_path": "/home/sarin/Music/monitoring-setup/otel-config.yaml",
+    "operator": "sarin",
+    "outcome": "APPLIED",
+    "reason": "WATO_RESTORE_BASELINE",
+    "reload_method": "docker restart otel-collector",
+    "requested_interval_s": 30.0,
+    "restart": {
+      "command": "/usr/bin/sudo -n /snap/bin/docker restart otel-collector",
+      "returncode": 0,
+      "status": "VERIFIED",
+      "stderr": "",
+      "stdout": "otel-collector"
+    },
+    "run_id": "RUN-WATO-A3-MEDIUM-R08",
+    "verification": {
+      "cadence_source": "collector_scrape_timestamps",
+      "details": [
+        {
+          "attempt": 1,
+          "cadence_delta_count": 0,
+          "cadence_enough_samples": false,
+          "cadence_ok": false,
+          "local_cadence": {
+            "delta_count": 0,
+            "error": "empty_window",
+            "first_timestamp_unix_s": "",
+            "last_timestamp_unix_s": "",
+            "median_delta_s": "",
+            "timestamp_count": 0,
+            "unique_deltas_s": [],
+            "window_end_unix_s": 1797089650,
+            "window_start_unix_s": 1797089650
+          },
+          "local_up": [
+            "1"
+          ],
+          "observed_at_utc": "2026-12-12T15:34:10.098Z",
+          "remote_up": [
+            "1"
+          ],
+          "up_ok": true,
+          "vm_health": "VERIFIED"
+        },
+        {
+          "attempt": 2,
+          "cadence_delta_count": 0,
+          "cadence_enough_samples": false,
+          "cadence_ok": false,
+          "local_cadence": {
+            "delta_count": 0,
+            "error": "no_samples_in_window",
+            "first_timestamp_unix_s": "",
+            "last_timestamp_unix_s": "",
+            "median_delta_s": "",
+            "timestamp_count": 0,
+            "unique_deltas_s": [],
+            "window_end_unix_s": 1797089665,
+            "window_start_unix_s": 1797089650
+          },
+          "local_up": [
+            "1"
+          ],
+          "observed_at_utc": "2026-12-12T15:34:25.116Z",
+          "remote_up": [
+            "1"
+          ],
+          "up_ok": true,
+          "vm_health": "VERIFIED"
+        },
+        {
+          "attempt": 3,
+          "cadence_delta_count": 0,
+          "cadence_enough_samples": false,
+          "cadence_ok": false,
+          "local_cadence": {
+            "delta_count": 0,
+            "error": "",
+            "first_timestamp_unix_s": 1797089663,
+            "last_timestamp_unix_s": 1797089663,
+            "median_delta_s": "",
+            "timestamp_count": 1,
+            "unique_deltas_s": [],
+            "window_end_unix_s": 1797089680,
+            "window_start_unix_s": 1797089650
+          },
+          "local_up": [
+            "1"
+          ],
+          "observed_at_utc": "2026-12-12T15:34:40.133Z",
+          "remote_up": [
+            "1"
+          ],
+          "up_ok": true,
+          "vm_health": "VERIFIED"
+        },
+        {
+          "attempt": 4,
+          "cadence_delta_count": 0,
+          "cadence_enough_samples": false,
+          "cadence_ok": false,
+          "local_cadence": {
+            "delta_count": 0,
+            "error": "",
+            "first_timestamp_unix_s": 1797089663,
+            "last_timestamp_unix_s": 1797089663,
+            "median_delta_s": "",
+            "timestamp_count": 1,
+            "unique_deltas_s": [],
+            "window_end_unix_s": 1797089695,
+            "window_start_unix_s": 1797089650
+          },
+          "local_up": [
+            "1"
+          ],
+          "observed_at_utc": "2026-12-12T15:34:55.151Z",
+          "remote_up": [
+            "1"
+          ],
+          "up_ok": true,
+          "vm_health": "VERIFIED"
+        },
+        {
+          "attempt": 5,
+          "cadence_delta_count": 1,
+          "cadence_enough_samples": false,
+          "cadence_ok": false,
+          "local_cadence": {
+            "delta_count": 1,
+            "error": "",
+            "first_timestamp_unix_s": 1797089663,
+            "last_timestamp_unix_s": 1797089693,
+            "median_delta_s": 30,
+            "timestamp_count": 2,
+            "unique_deltas_s": [
+              30
+            ],
+            "window_end_unix_s": 1797089710,
+            "window_start_unix_s": 1797089650
+          },
+          "local_up": [
+            "1"
+          ],
+          "observed_at_utc": "2026-12-12T15:35:10.169Z",
+          "remote_up": [
+            "1"
+          ],
+          "up_ok": true,
+          "vm_health": "VERIFIED"
+        },
+        {
+          "attempt": 6,
+          "cadence_delta_count": 1,
+          "cadence_enough_samples": false,
+          "cadence_ok": false,
+          "local_cadence": {
+            "delta_count": 1,
+            "error": "",
+            "first_timestamp_unix_s": 1797089663,
+            "last_timestamp_unix_s": 1797089693,
+            "median_delta_s": 30,
+            "timestamp_count": 2,
+            "unique_deltas_s": [
+              30
+            ],
+            "window_end_unix_s": 1797089725,
+            "window_start_unix_s": 1797089650
+          },
+          "local_up": [
+            "1"
+          ],
+          "observed_at_utc": "2026-12-12T15:35:25.178Z",
+          "remote_up": [
+            "1"
+          ],
+          "up_ok": true,
+          "vm_health": "VERIFIED"
+        },
+        {
+          "attempt": 7,
+          "cadence_delta_count": 2,
+          "cadence_enough_samples": true,
+          "cadence_ok": true,
+          "local_cadence": {
+            "delta_count": 2,
+            "error": "",
+            "first_timestamp_unix_s": 1797089663,
+            "last_timestamp_unix_s": 1797089723,
+            "median_delta_s": 30.0,
+            "timestamp_count": 3,
+            "unique_deltas_s": [
+              30
+            ],
+            "window_end_unix_s": 1797089740,
+            "window_start_unix_s": 1797089650
+          },
+          "local_up": [
+            "1"
+          ],
+          "observed_at_utc": "2026-12-12T15:35:40.195Z",
+          "remote_up": [
+            "1"
+          ],
+          "up_ok": true,
+          "vm_health": "VERIFIED"
+        }
+      ],
+      "status": "VERIFIED"
+    },
+    "verification_status": "VERIFIED"
+  },
+  "run_id": "RUN-WATO-A3-MEDIUM-R08",
+  "started_at_utc": "2026-12-12T15:28:51.557Z",
+  "status": "INCLUDED",
+  "sudo_mode": "sudo -n",
+  "summary": {
+    "applied_interval_s": 15.0,
+    "baseline_id": "A3_NO_HYSTERESIS",
+    "config_path": "/home/sarin/Music/monitoring-setup/ccto-research/configurations/wato_policy_a3_no_hysteresis.json",
+    "config_sha256": "90f8d36b9901fecaa09600e126d44a72c2f0ca9d6ae8b331d29326b65005a86d",
+    "configuration_apply_success_rate": 1.0,
+    "configured_interval_s": 15.0,
+    "cooldown_end_utc": "2026-12-12T15:34:09.317Z",
+    "cooldown_s": 15.0,
+    "cooldown_start_utc": "2026-12-12T15:33:54.317Z",
+    "duplicate_samples": 0,
+    "effective_interval_s": 10.0,
+    "end_utc": "2026-12-12T15:34:09.317Z",
+    "event_detection_delay_s": 8.2135,
+    "event_recall": 0.666667,
+    "exclusion_reason": "",
+    "expected_samples": 17,
+    "experiment_id": "EXP-WATO-RAMP-V4",
+    "inclusion_status": "INCLUDED",
+    "independent_detection_valid": true,
+    "independent_event_detection_delay_s": 8.213500022888184,
+    "independent_event_false_negative_rate": 0.3333333333333333,
+    "independent_event_false_positive_rate": 0.3333333333333333,
+    "independent_event_precision": 1.0,
+    "independent_event_recall": 0.6666666666666666,
+    "interval_change_count": 2,
+    "mae": 6.436994,
+    "measurement_window_end_utc": "2026-12-12T15:33:54.317Z",
+    "measurement_window_start_utc": "2026-12-12T15:29:37.484Z",
+    "missing_samples": 0,
+    "monitoring_cpu_mean_percent": 1.927452,
+    "monitoring_net_rx_bytes": 7433908,
+    "monitoring_net_tx_bytes": 4918228,
+    "monitoring_rss_peak_bytes": 664170496,
+    "notes": "{\"adaptive_decision_latency_mean_ms\": 0.237192, \"adaptive_decision_latency_ms\": {\"p50\": 0.274713, \"p95\": 0.356888, \"p99\": 0.3816}, \"applied_interval_s\": 15.0, \"apply_count\": 3, \"cadence\": {\"duplicate_samples\": 0, \"effective_interval_s\": 10.0, \"interval_p50_s\": 10.0, \"interval_p95_s\": 15.0, \"sample_count\": 36}, \"configuration_apply_attempt_count\": 2, \"configuration_apply_success_count\": 2, \"configuration_apply_success_rate\": 1.0, \"controller_quality_proxy_validated\": false, \"cooldown_started_epoch\": 1797089634.3056426, \"decision_count\": 7, \"expected_samples\": 17, \"export_manifest\": {\"node_cpu_seconds_total{instance=\\\"node_exporter:9100\\\"}\": {\"blocks\": 128, \"duration_ms\": 1.099, \"status\": 200}, \"node_memory_MemAvailable_bytes{instance=\\\"node_exporter:9100\\\"}\": {\"blocks\": 1, \"duration_ms\": 0.981, \"status\": 200}, \"node_memory_MemTotal_bytes{instance=\\\"node_exporter:9100\\\"}\": {\"blocks\": 1, \"duration_ms\": 0.68, \"status\": 200}, \"up{instance=\\\"node_exporter:9100\\\"}\": {\"blocks\": 1, \"duration_ms\": 1.033, \"status\": 200}, \"wato_workload_event_active\": {\"blocks\": 1, \"duration_ms\": 0.561, \"status\": 200}}, \"independent_detection\": {\"detection_delay_mean_s\": 8.213500022888184, \"detection_delay_median_s\": 8.213500022888184, \"detection_metric_validation_errors\": [], \"detection_metrics_valid\": true, \"detector_source\": \"collector_derived_cpu_utilization\", \"detector_threshold_percent\": 80.0, \"false_negative_rate\": 0.3333333333333333, \"false_positive_rate\": 0.3333333333333333, \"fn_events\": 1, \"fp_detection_intervals\": 0, \"fp_negative_windows\": 1, \"ground_truth_source\": \"independent_proc_stat_observations\", \"ground_truth_validation\": {\"ground_truth_invalid_reasons\": [], \"ground_truth_method\": \"independent /proc/stat CPU observations attached to workload-labelled windows\", \"ground_truth_valid\": true, \"negative_windows\": 3, \"negative_windows_not_quiescent\": 0, \"negative_windows_quiescent\": 3, \"negative_windows_unobserved\": 0, \"positive_windows\": 3, \"positive_windows_observed\": 3, \"positive_windows_unobserved\": 0}, \"match_window_s\": 30.0, \"negative_windows\": 3, \"positive_events\": 3, \"precision\": 1.0, \"recall\": 0.6666666666666666, \"tn_negative_windows\": 2, \"tp_events\": 2}, \"independent_ground_truth\": {\"cpu_samples\": 573, \"false_negative_rate\": 0.3333333333333333, \"false_positive_rate\": 0.3333333333333333, \"positive_peak_observations\": 3, \"precision\": 1.0, \"recall\": 0.6666666666666666}, \"interval_change_count\": 2, \"measurement_window_end_utc\": \"2026-12-12T15:33:54.317Z\", \"measurement_window_start_utc\": \"2026-12-12T15:29:37.484Z\", \"missing_samples\": 0, \"quality\": {\"detected_positive_events\": 2, \"detection_intervals\": 2, \"eligible_positive_events\": 3, \"event_detection_delay_s\": 8.2135, \"event_precision\": 0.5, \"event_recall\": 0.666667, \"false_positive_rate\": 0.666667, \"false_positive_windows\": 2, \"metric_name\": \"cpu_utilization\", \"missed_positive_events\": 1, \"negative_windows\": 3, \"operator\": \">=\", \"threshold\": 80.0, \"true_negative_windows\": 1, \"validation_pass\": false}, \"quality_signal_validated\": false, \"reconstruction_error\": {\"mae\": 6.436994, \"method\": \"collector-derived cpu_utilization series versus independent /proc/stat ground truth series\", \"pairs\": 304, \"rmse\": 14.207205, \"tolerance_ms\": 2500.0}, \"remote_target_unchanged\": true, \"resource_measurement\": {\"controller_cpu_method\": \"main WATO thread /proc/<pid>/task/<tid>/stat; RSS is process-level\", \"network_method\": \"per-container network namespace RX/TX deltas; no cross-component summation\", \"query_count\": 116, \"storage_status\": \"NOT_VERIFIED\", \"system_cpu_mean_percent\": 47.282815, \"system_cpu_p50_percent\": 38.636364, \"system_cpu_p95_percent\": 96.60804, \"system_cpu_p99_percent\": 97.150942, \"system_cpu_peak_percent\": 97.741531}, \"window_median_interval_s\": 10.0}",
+    "observed_samples": 36,
+    "query_latency_p50_ms": 1.6145,
+    "query_latency_p95_ms": 5.09425,
+    "query_latency_p99_ms": 11.8879,
+    "rmse": 14.207205,
+    "run_id": "RUN-WATO-A3-MEDIUM-R08",
+    "run_order": 34,
+    "seed": 20261218,
+    "start_utc": "2026-12-12T15:29:22.484Z",
+    "storage_bytes_delta": "",
+    "storage_verification_status": "NOT_VERIFIED",
+    "target": "node_exporter:9100",
+    "warmup_end_utc": "2026-12-12T15:29:37.484Z",
+    "warmup_s": 15.0,
+    "warmup_start_utc": "2026-12-12T15:29:22.484Z",
+    "window_median_interval_s": 10.0,
+    "workload_type": "v4_ramp"
+  },
+  "target": "node_exporter:9100",
+  "warmup_s": 15.0,
+  "workload_type": "v4_ramp"
+}

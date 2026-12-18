@@ -1,0 +1,23 @@
+\caption{Parameters of the complete WATO policy as executed in every closed stage.}
+\label{tab:policy}
+\begin{tabular}{@{}p{0.3181\textwidth}p{0.6362\textwidth}@{}}
+\toprule
+Parameter & Value \\
+\midrule
+Candidate intervals & $5, 10, 15, 30$ s \\
+Cost model & $cost(I)=3600/I$ samples per hour \\
+Cost budget & 720 samples per hour \\
+Risk weights & missing 0.15, volatility 0.15, spike 0.20, event 0.30, latency 0.10, overhead 0.10 \\
+Quality proxy & $P(I)=\exp(-I/\tau)$, $\tau=\max(I_{\min},45/(1+2R))$ \\
+Quality floor & $P(I) \geq 0.4$ \\
+Missing-sample ceiling & $\leq 0.25$ \\
+Query-latency ceiling & $\leq 1500$ ms \\
+Overhead ceiling & $\leq 25\,\%$ \\
+Event-active guard & $I \leq 10$ s while an event is active \\
+Hysteresis & proxy margin 0.05 \\
+Cooldown & 30 s \\
+Minimum observations & 2 \\
+Rollback window & 120 s, proxy-drop threshold 0.15 \\
+Decision period & 15 s \\
+\bottomrule
+\end{tabular}

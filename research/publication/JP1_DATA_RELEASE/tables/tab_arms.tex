@@ -1,0 +1,17 @@
+\caption{Experimental arms: the complete policy, six single-factor ablations and the fixed-cadence controls.}
+\label{tab:arms}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.0655\textwidth}p{0.2432\textwidth}p{0.1029\textwidth}p{0.1403\textwidth}p{0.3460\textwidth}@{}}
+\toprule
+Arm & Configuration & Mode & Intervals & Note \\
+\midrule
+A5 & complete policy & adaptive & 5, 10, 15, 30 & all constraints active \\
+A1 & workload awareness removed & adaptive & 5, 10, 15, 30 & event guard active \\
+A2 & quality floor removed & adaptive & 5, 10, 15, 30 & event guard active \\
+A3 & hysteresis removed & adaptive & 5, 10, 15, 30 & all other constraints active \\
+A4 & cooldown removed & adaptive & 5, 10, 15, 30 & all other constraints active \\
+A6 & missing-sample ceiling removed & adaptive & 5, 10, 15, 30 & all other constraints active \\
+A7 & event-active guard removed & adaptive & 5, 10, 15, 30 & quality floor active \\
+Fixed & fixed-cadence control & fixed & 5 / 10 / 15 / 30 s & no control loop \\
+\bottomrule
+\end{tabular}

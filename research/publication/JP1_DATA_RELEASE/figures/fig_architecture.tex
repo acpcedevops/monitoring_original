@@ -1,0 +1,41 @@
+% Architecture figure for JP1, drawn from docker-compose.yml and the archived
+% baseline otel-config.yaml. Standalone document so it can be compiled and
+% inspected on its own; the manuscript includes the produced PDF.
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, align=center, inner sep=4pt},
+  data/.style={->, >=Stealth, thick},
+  ctrl/.style={->, >=Stealth, thick, dashed},
+  lab/.style={font=\scriptsize\itshape}
+]
+% ---- data plane (left to right) ----
+\node[box, fill=blue!6]   (host)   at (0,0)     {Monitored host\\\scriptsize Node Exporter :9100};
+\node[box, fill=blue!6]   (remote) at (0,-2.1)  {Remote target\\\scriptsize Node Exporter :9100};
+\node[box, fill=orange!10](col)    at (5.4,0)   {OpenTelemetry Collector\\\scriptsize prometheus receiver\\\scriptsize $\to$ batch $\to$ prometheusremotewrite};
+\node[box, fill=green!8]  (vm)     at (10.2,0)  {VictoriaMetrics\\\scriptsize storage + query API};
+\node[box, fill=purple!8] (graf)   at (14.6,0)  {Grafana\\\scriptsize visualisation};
+
+\draw[data] (host.east)   -- node[above,lab]{scrape} (col.west);
+\draw[data] (remote.east) -- node[below,lab,pos=0.35]{scrape} (col.west);
+\draw[data] (col.east)    -- node[above,lab]{remote write} (vm.west);
+\draw[data] (vm.east)     -- node[above,lab]{query} (graf.west);
+
+% ---- control plane (below) ----
+\node[box, fill=yellow!14](apply) at (5.4,-2.6) {Apply + verify path\\\scriptsize checksummed backup\\\scriptsize post-apply verification\\\scriptsize automatic restore};
+\node[box, fill=red!8]    (ctrl)  at (10.2,-2.6){WATO controller\\\scriptsize \texttt{experiment/wato.py}\\\scriptsize risk $\cdot$ proxy $\cdot$ constraints\\\scriptsize hysteresis $\cdot$ cooldown $\cdot$ rollback};
+
+\draw[ctrl] (apply.north) -- node[right,lab,pos=0.5]{rewrite interval} (col.south);
+\draw[ctrl] (vm.south) -- node[right,lab,pos=0.5]{query $p_{95}$} (ctrl.north);
+\draw[ctrl] (ctrl.west) -- node[above,lab]{new interval} (apply.east);
+
+% ---- measurement boundary ----
+\begin{scope}[on background layer]
+\node[draw=gray, dashed, rounded corners, fit=(host)(remote)(col)(vm)(graf)(ctrl)(apply),
+      inner sep=8pt, label={[lab]above left:single host, 16 logical cores}] (bound) {};
+\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,22 @@
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Single-factor ablations against the complete policy ($n=45$ pairs per comparison).}
+\label{tab:ablation}
+\begin{tabular}{@{}p{0.19\textwidth}p{0.10\textwidth}p{0.09\textwidth}p{0.10\textwidth}p{0.10\textwidth}p{0.12\textwidth}p{0.08\textwidth}p{0.05\textwidth}@{}}
+\toprule
+Comparison & Metric & Control & Treatment & \% change & $p$ (Wilcoxon) & $d_z$ & $n$ \\
+\midrule
+A1 no workload awareness & CPU\% & 1.439 & 1.163 & -18.8 & 5.68e-14 & -1.85 & 45 \\
+A1 no workload awareness & Samples & 34.378 & 22.289 & -34.3 & 3.32e-09 & -2.76 & 45 \\
+A2 no quality floor & CPU\% & 1.439 & 1.383 & -3.3 & 2.30e-02 & -0.38 & 45 \\
+A2 no quality floor & Samples & 34.378 & 32.578 & -3.8 & 1.28e-02 & -0.33 & 45 \\
+A3 no hysteresis & CPU\% & 1.439 & 1.438 & 0.5 & 9.02e-01 & -0.01 & 45 \\
+A3 no hysteresis & Samples & 34.378 & 34.178 & 0.8 & 6.88e-01 & -0.04 & 45 \\
+A4 no cooldown & CPU\% & 1.439 & 1.408 & -1.4 & 1.92e-01 & -0.16 & 45 \\
+A4 no cooldown & Samples & 34.378 & 33.467 & -1.5 & 2.35e-01 & -0.19 & 45 \\
+A6 no missing ceiling & CPU\% & 1.439 & 1.430 & 0.1 & 6.31e-01 & -0.04 & 45 \\
+A6 no missing ceiling & Samples & 34.378 & 33.600 & -0.6 & 7.82e-01 & -0.13 & 45 \\
+A7 no event guard & CPU\% & 1.439 & 1.330 & -6.9 & 6.83e-05 & -0.61 & 45 \\
+A7 no event guard & Samples & 34.378 & 29.156 & -14.1 & 2.21e-08 & -1.18 & 45 \\
+\bottomrule
+\end{tabular}

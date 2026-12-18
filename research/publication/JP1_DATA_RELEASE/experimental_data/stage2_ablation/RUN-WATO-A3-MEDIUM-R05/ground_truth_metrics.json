@@ -1,0 +1,132 @@
+{
+  "method": "workload event logs plus independent /proc/stat peak observations; CPU telemetry detector at 80 percent; 30 second post-event matching window",
+  "results": {
+    "detection_delay_mean_s": 8.998499989509583,
+    "detection_delay_median_s": 8.998499989509583,
+    "detection_intervals": 2,
+    "detection_metric_validation_errors": [],
+    "detection_metrics_valid": true,
+    "detection_records": [
+      {
+        "classification": "TP",
+        "delay_s": 8.026999950408936,
+        "detection_end_s": 1796984284.255,
+        "detection_index": 0,
+        "detection_start_s": 1796984227.307,
+        "matched_event_id": "EVT-c05e70aea74d",
+        "matched_positive_index": 0
+      },
+      {
+        "classification": "TP",
+        "delay_s": 9.97000002861023,
+        "detection_end_s": 1796984354.255,
+        "detection_index": 1,
+        "detection_start_s": 1796984324.255,
+        "matched_event_id": "EVT-350fd5ae40ac",
+        "matched_positive_index": 1
+      }
+    ],
+    "detector_source": "collector_derived_cpu_utilization",
+    "detector_threshold_percent": 80.0,
+    "duplicate_unmatched_detections_in_positive_windows": 0,
+    "event_records": [
+      {
+        "classification": "TP",
+        "detection_delay_s": 8.026999950408936,
+        "event_end_s": 1796984274.328,
+        "event_id": "EVT-c05e70aea74d",
+        "event_start_s": 1796984219.28,
+        "event_type": "cpu_spike",
+        "matched_detection_index": 0,
+        "observed_peak_cpu_percent": 98.110831,
+        "observed_peak_utc": "2026-12-11T10:17:39.283Z",
+        "quality_label": "positive"
+      },
+      {
+        "classification": "TP",
+        "detection_delay_s": 9.97000002861023,
+        "event_end_s": 1796984326.301,
+        "event_id": "EVT-350fd5ae40ac",
+        "event_start_s": 1796984314.285,
+        "event_type": "cpu_spike",
+        "matched_detection_index": 1,
+        "observed_peak_cpu_percent": 96.347607,
+        "observed_peak_utc": "2026-12-11T10:18:45.365Z",
+        "quality_label": "positive"
+      },
+      {
+        "classification": "FN",
+        "detection_delay_s": "",
+        "event_end_s": 1796984351.304,
+        "event_id": "EVT-1d1de9679804",
+        "event_start_s": 1796984326.301,
+        "event_type": "cpu_spike",
+        "matched_detection_index": "",
+        "observed_peak_cpu_percent": 91.780822,
+        "observed_peak_utc": "2026-12-11T10:19:04.901Z",
+        "quality_label": "positive"
+      },
+      {
+        "classification": "TN",
+        "detection_delay_s": "",
+        "event_end_s": 1796984219.279,
+        "event_id": "EVT-9fa03cb95cef",
+        "event_start_s": 1796984184.24,
+        "event_type": "normal",
+        "matched_detection_index": "",
+        "observed_peak_cpu_percent": 52.78481,
+        "observed_peak_utc": "2026-12-11T10:16:31.169Z",
+        "quality_label": "negative"
+      },
+      {
+        "classification": "FP",
+        "detection_delay_s": "",
+        "event_end_s": 1796984314.285,
+        "event_id": "EVT-3b87ea88504e",
+        "event_start_s": 1796984279.297,
+        "event_type": "normal",
+        "matched_detection_index": "",
+        "observed_peak_cpu_percent": 42.767296,
+        "observed_peak_utc": "2026-12-11T10:18:15.323Z",
+        "quality_label": "negative"
+      },
+      {
+        "classification": "TN",
+        "detection_delay_s": "",
+        "event_end_s": 1796984384.292,
+        "event_id": "EVT-386a8ad428e5",
+        "event_start_s": 1796984356.279,
+        "event_type": "normal",
+        "matched_detection_index": "",
+        "observed_peak_cpu_percent": 37.232704,
+        "observed_peak_utc": "2026-12-11T10:19:23.920Z",
+        "quality_label": "negative"
+      }
+    ],
+    "false_negative_rate": 0.3333333333333333,
+    "false_positive_rate": 0.3333333333333333,
+    "fn_events": 1,
+    "fp_detection_intervals": 0,
+    "fp_negative_windows": 1,
+    "ground_truth_source": "independent_proc_stat_observations",
+    "ground_truth_validation": {
+      "ground_truth_invalid_reasons": [],
+      "ground_truth_method": "independent /proc/stat CPU observations attached to workload-labelled windows",
+      "ground_truth_valid": true,
+      "negative_windows": 3,
+      "negative_windows_not_quiescent": 0,
+      "negative_windows_quiescent": 3,
+      "negative_windows_unobserved": 0,
+      "positive_windows": 3,
+      "positive_windows_observed": 3,
+      "positive_windows_unobserved": 0
+    },
+    "match_window_s": 30.0,
+    "negative_windows": 3,
+    "positive_events": 3,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "tn_negative_windows": 2,
+    "tp_events": 2
+  }
+}
